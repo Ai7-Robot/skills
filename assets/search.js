@@ -11,7 +11,7 @@
     }
     fill(catsel,'cat'); fill(authsel,'author');
     var home=res && res.id==='qres';
-    function href(x){ return (home ? 'skills/' : '') + x.slug + '.html'; }
+    function href(x){ var dir = x.pending ? 'pending/' : 'skills/'; return ((home ? 'skills/' : '') + (x.pending ? '../pending/' : '') ) ? (home ? (x.pending ? 'pending/' : 'skills/') + x.slug + '.html' : (x.pending ? '../pending/' : '') + x.slug + '.html') : ''; }
     function run(){
       var s=(q&&q.value||'').trim().toLowerCase();
       var c=catsel?catsel.value:'', a=authsel?authsel.value:'';
