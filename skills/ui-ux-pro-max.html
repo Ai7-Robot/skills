@@ -1,27 +1,28 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UI/UX 設計資料庫 — Ai7 Skills</title>
-<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
-<link rel="stylesheet" href="../assets/style.css?v=4">
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
 </head><body>
-<header><div class="wrap nav">
-<a class="logo" href="../index.html"><i></i>Ai7 <span>· Skills</span></a>
-<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
-<span class="sp"></span>
-<button class="tg" onclick="tg()">主題</button>
-</div></header>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2026-12-30</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
 <main class="wrap">
 <article class="skill">
 <div class="crumb"><a href="../skills/">← Skill 圖鑑</a> / 設計</div>
-<div class="cover " aria-hidden="true"><svg viewBox="0 0 400 132" preserveAspectRatio="xMidYMid slice">
-<defs><linearGradient id="g5005" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45" stop-opacity=".55"/><stop offset=".55" stop-color="#0d111c" stop-opacity=".9"/><stop offset="1" stop-color="#ffd166" stop-opacity=".35"/></linearGradient></defs>
-<rect width="400" height="132" fill="url(#g5005)"/><circle cx="70%" cy="70%" r="42%" fill="#8b7cff" fill-opacity=".16"/><path d="M0 120 L400 40" stroke="#ffd166" stroke-opacity=".3" stroke-width="1.5"/>
-<text x="24" y="112" font-family="Noto Serif TC,Songti SC,Georgia,serif" font-size="110" font-weight="700" fill="#ffd166" fill-opacity=".22">設</text>
-<text x="376" y="30" text-anchor="end" font-family="ui-monospace,monospace" font-size="10" letter-spacing="2" fill="#fff" fill-opacity=".5">設計</text>
-</svg></div>
+<span class="kicker">設計 · nextlevelbuilder</span>
 <h1>UI/UX 設計資料庫</h1>
-<div class="meta"><span>skill：<code>ui-ux-pro-max</code></span><span>作者：nextlevelbuilder</span><span class="chip acc">設計</span><span class="badge b-ok">建議保留</span></div>
+<div class="meta"><span>skill：<code>ui-ux-pro-max</code></span><span>nextlevelbuilder</span><span class="badge b-ok">建議保留</span></div>
+<div class="cover" aria-hidden="true"><svg viewBox="0 0 400 148" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="148" fill="#0f0f0e"/><circle cx="264" cy="61" r="33" fill="#e0524a" fill-opacity=".16"/><path d="M0 101 H400" stroke="#e0524a" stroke-opacity=".3" stroke-width="1"/><path d="M0 133 H400" stroke="#e0524a" stroke-opacity=".18" stroke-width="1"/>
+<text x="384" y="26" text-anchor="end" font-family="Newsreader,Georgia,serif" font-size="20" font-style="italic" fill="#e0524a" fill-opacity=".75">設</text>
+</svg></div>
 <div class="pull"><p>設計介面時的「顧問」：可搜尋的本地資料庫，有 80 款設計風格、194 個產品配色（連推理邏輯）、74 組字體配對、141 條 UX 規則、105 個圖示、20 個 GSAP 動效、25 種圖表、23 個技術棧規範。</p></div>
+<h2>可以做到什麼（具體例子）</h2><p>幫你決定一個網站的【風格方向】：配色、字體配對、版面比例、每頁的資訊次序，甚至直接生成可用的設計方案檔。適合你開新品牌網站前，先要一份「唔係模板味」的設計規格。</p>
 <h2>裡面有什麼</h2><ul>
 <li>一個 <code>search.py</code> 命令查資料庫；設計系統產生器（風格、配色、字體、禁忌、交付檢查）</li>
 <li>同一套裝另有 6 個子工具（見 <code>claudekit\</code>  folder）</li>
@@ -41,11 +42,11 @@
 <li>Python 3（已有）、Node 已備</li>
 </ul>
 <h2>對你目前的情況</h2><p><b>建議：保留（主力設計 skill）。</b></p>
+<h2>原文章節</h2><div class="sec-chips"><span>When to Apply</span><span>Rule Categories by Priority</span><span>Running the search tool</span><span>Workflow</span><span>Query Contract</span><span>If a search returns 0 results</span><span>Example Workflow</span><span>Output Formats</span><span>Tips for Better Results</span><span>Before Delivering App UI</span></div>
 <h2>想查看原文</h2><p>同資料夾 <code>SKILL.md</code>、<code>scripts/</code>、<code>data/</code>。</p>
 <hr><a class="btn" href="../skills/">← 返回 Skill 圖鑑</a>
 </article></main>
-<footer><div class="wrap"><b style="color:var(--tx)">Ai7 · Skills</b> — 開箱式 Skill 圖鑑。由 Hermes 讀取本機 skill 的中文說明自動生成。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a> · 內容只供介紹，不構成安全或商用授權保證。</div></footer>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
 <script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 (function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
-
 </body></html>
