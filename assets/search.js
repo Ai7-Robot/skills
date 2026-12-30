@@ -18,7 +18,7 @@
         if(c && x.cat!==c) return false;
         if(a && x.author!==a) return false;
         if(!s) return home? false : true;
-        return (x.name+' '+x.cn+' '+x.one+' '+x.cat).toLowerCase().includes(s);
+        return (x.name+' '+x.cn+' '+x.one+' '+x.cat+' '+(x.kw||'')).toLowerCase().includes(s);
       });
       if(count) count.textContent=out.length+' 個結果';
       out=out.slice(0, home?9:400);
