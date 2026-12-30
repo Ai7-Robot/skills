@@ -2,16 +2,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>粵語配音唔可以亂揀：CosyVoice 3、Qwen3-TTS、Kokoro — 工具指南</title>
 <meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
-<link rel="stylesheet" href="../assets/style.css?v=3">
+<link rel="stylesheet" href="../assets/style.css?v=4">
 </head><body>
 <header><div class="wrap nav">
-<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="logo" href="../index.html"><i></i>Ai7 <span>· Skills</span></a>
 <a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
 <span class="sp"></span>
-<button class="tg" onclick="tg()">🌓</button>
+<button class="tg" onclick="tg()">主題</button>
 </div></header>
-<main class="wrap"><article class="guide"><div style="color:var(--mut);font-size:13px"><a href="../guides/index.html">← 工具指南</a></div>
-<h1>粵語配音唔可以亂揀：CosyVoice 3、Qwen3-TTS、Kokoro</h1><p style="color:var(--mut)">F5-TTS 同 XTTS 好正？權重非商用，唔好踩。</p>
+<main class="wrap"><article class="guide"><div class="crumb"><a href="../guides/index.html">← 工具指南</a></div>
+<span class="kicker"><b></b> PLAYBOOK</span><h1>粵語配音唔可以亂揀：CosyVoice 3、Qwen3-TTS、Kokoro</h1><p style="color:var(--mut);font-size:17px">F5-TTS 同 XTTS 好正？權重非商用，唔好踩。</p>
 <div class="verdict"><b>一句結論：</b>先試 <b>CosyVoice 3</b>（Apache-2.0、18+ 中文方言含粵語、零樣本克隆）；Qwen3-TTS 更自然但粵語帶少少國語腔；Kokoro 最快但無克隆、無粵語。</div>
 <h2>對比表</h2>
 <table><tr><th>模型</th><th>聲音克隆</th><th>粵語</th><th>授權</th><th>對你</th></tr>
@@ -30,8 +30,8 @@
 <h2>我建議點用</h2>
 <ol><li>本地裝 CosyVoice 3，先做 3 個聲線樣本試聽；唔滿意試 Qwen3-TTS。</li><li>你已有 VoiceStudio 0.6.3（CLI）＋ local-audio-transcription（Whisper）；可先把模型下載然後接。</li><li>時間碼字幕用 WhisperX，配音長度配合字幕。</li></ol>
 
-<p style="margin-top:24px"><a class="chip" href="../guides/index.html">← 返回工具指南</a></p></article></main>
-<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<hr><a class="btn" href="../guides/index.html">← 返回工具指南</a></article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 · Skills</b> — 開箱式 Skill 圖鑑。由 Hermes 讀取本機 skill 的中文說明自動生成。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a> · 內容只供介紹，不構成安全或商用授權保證。</div></footer>
 <script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 (function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
 
