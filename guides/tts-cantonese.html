@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>粵語配音唔可以亂揀：CosyVoice 3、Qwen3-TTS、Kokoro — 工具指南</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap"><article class="guide"><div style="color:var(--mut);font-size:13px"><a href="../guides/index.html">← 工具指南</a></div>
+<h1>粵語配音唔可以亂揀：CosyVoice 3、Qwen3-TTS、Kokoro</h1><p style="color:var(--mut)">F5-TTS 同 XTTS 好正？權重非商用，唔好踩。</p>
+<div class="verdict"><b>一句結論：</b>先試 <b>CosyVoice 3</b>（Apache-2.0、18+ 中文方言含粵語、零樣本克隆）；Qwen3-TTS 更自然但粵語帶少少國語腔；Kokoro 最快但無克隆、無粵語。</div>
+<h2>對比表</h2>
+<table><tr><th>模型</th><th>聲音克隆</th><th>粵語</th><th>授權</th><th>對你</th></tr>
+<tr><td><b>CosyVoice 3（0.5B）</b></td><td>✅ 零樣本</td><td>✅（廣東話）</td><td>Apache-2.0 ✅</td><td><b>首選</b></td></tr>
+<tr><td><b>Qwen3-TTS（0.6B／1.7B）</b></td><td>✅ 3 秒克隆</td><td>△（少量國語腔，需試）</td><td>Apache-2.0 ✅</td><td>次選／多語</td></tr>
+<tr><td>Kokoro-82M</td><td>❌（固定聲線）</td><td>❌（有國語）</td><td>Apache-2.0 ✅</td><td>英文快稿</td></tr>
+<tr><td>F5-TTS</td><td>✅</td><td>❌（漢字讀普通話）</td><td>程式碼 MIT；<b>權重 CC-BY-NC</b> ❌</td><td><b>避開商用</b></td></tr>
+<tr><td>XTTS-v2</td><td>✅</td><td>部分</td><td><b>非商用</b> ❌</td><td><b>避開</b></td></tr>
+</table>
+<h2>要留意</h2>
+<ul>
+<li><b>兩層授權分開睇</b>：F5-TTS 程式碼 MIT 似好自由，但模型權重係 CC-BY-NC（非商業）。</li>
+<li><b>克隆＝肖像權利</b>：只克隆有本人同意嘅聲音；建議保留同意紀錄。</li>
+<li><b>Microsoft Edge TTS（zh-HK）</b>：質素穩定但要經雲端，條款同自動化有限制；Pilot 可用 Azure TTS 對比。</li>
+</ul>
+<h2>我建議點用</h2>
+<ol><li>本地裝 CosyVoice 3，先做 3 個聲線樣本試聽；唔滿意試 Qwen3-TTS。</li><li>你已有 VoiceStudio 0.6.3（CLI）＋ local-audio-transcription（Whisper）；可先把模型下載然後接。</li><li>時間碼字幕用 WhisperX，配音長度配合字幕。</li></ol>
+
+<p style="margin-top:24px"><a class="chip" href="../guides/index.html">← 返回工具指南</a></p></article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

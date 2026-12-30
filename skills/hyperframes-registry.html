@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>現成組件庫 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<article class="skill">
+<div style="color:var(--mut);font-size:13px"><a href="../skills/">← Skill 圖鑑</a> / 影音</div>
+<div class="cover">🎬</div>
+<h1>現成組件庫</h1>
+<div style="color:var(--mut)">skill 名：<code>hyperframes-registry</code> · 作者：heygen/hyperframes</div>
+<p class="lead"><p>約 450 個現成影片組件（轉場、疊加、標題、動態字、字幕、圖表、地圖疊層、3D、鏡頭運動），以可編輯原始碼方式安裝入專案，唔使由零手砌。</p></p>
+<span class="badge b-ok">建議保留</span>
+<h2>📦 裡面有什麼</h2><p>| 部分 | 內容 |</p>
+<p>| --- | --- |</p>
+<p>| <code>SKILL.md</code> | 幾時先用 registry、<code>hyperframes add</code>／<code>catalog</code> 用法 |</p>
+<p>| 組件目錄 | 透過 CLI 從官方 registry 查詢及安裝（非本機預載） |</p>
+<h2>🔥 賣點／厲害的地方</h2><ul>
+<li>常用視覺效果（CRT 掃描線、故障、菲林顆粒、圖表）已有現成，直接改源碼。</li>
+<li>由 CLI 安裝到專案，程式碼歸你，可自由修改。</li>
+<li>分類清楚，代理唔需要憑空設計。</li>
+<li>與主 skill 的渲染契約一致。</li>
+</ul>
+<h2>🎯 幾時會用到</h2><ul>
+<li>想加一個有名有姓的效果（例如 glitch、film grain）。</li>
+<li>想做圖表或地圖動畫。</li>
+<li>想快點試不同風格。</li>
+</ul>
+<h2>🚧 限制／不適用</h2><ul>
+<li>組件係線上 registry 下載，第一次用要聯網。</li>
+<li>部分組件可能用到可選媒體工具（配音、生成圖），未必即用。</li>
+<li>唔係所有組件都本地化（文案以英文為主）。</li>
+</ul>
+<h2>🔧 需要額外準備</h2><ul>
+<li>網絡連線；CLI 已安裝。無需帳戶。</li>
+</ul>
+<h2>💡 對你目前的情況</h2><p><b>建議：保留</b>。屬主 skill 的配套，實際用 <code>hyperframes catalog</code> 查詢。</p>
+<h2>🔗 想查看原文</h2><p>同資料夾的 <code>SKILL.md</code>；<code>hyperframes catalog --help</code>。</p>
+<p style="margin-top:26px"><a class="chip" href="../skills/">← 返回 Skill 圖鑑</a></p>
+</article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

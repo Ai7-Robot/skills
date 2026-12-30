@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill 圖鑑 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<section class="hero" style="padding-bottom:10px"><h1>Skill 圖鑑</h1><p>全部已收錄 skill，可按分類、作者、關鍵字搜尋。</p></section>
+<input class="search" id="q" placeholder="搜尋 skill（中英文都可以）…" autocomplete="off">
+<div class="toolbar"><select id="cat"></select><select id="auth"></select><span id="count" style="color:var(--mut);padding:10px 4px"></span></div>
+<div class="skillgrid" id="results"></div>
+<script>window.INDEX_URL="../data/skills.json";</script>
+<script src="../assets/search.js"></script></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>架構圖生成器 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<article class="skill">
+<div style="color:var(--mut);font-size:13px"><a href="../skills/">← Skill 圖鑑</a> / 工具</div>
+<div class="cover">🧰</div>
+<h1>架構圖生成器</h1>
+<div style="color:var(--mut)">skill 名：<code>archify</code> · 作者：tt-a1i/archify</div>
+<p class="lead"><p>用一句話、一段文件或一個程式碼倉庫，產生<b>離線可用、可互動、可直接編輯</b>的單一 HTML 圖（架構、流程、時序、資料流、狀態、ERD、類別、樹狀、時間線、瀑布圖共 10 類），亦可做一頁式解說頁（Explainer）。</p></p>
+<span class="badge b-ok">建議保留</span>
+<h2>📦 裡面有什麼</h2><p>| 部分 | 內容 |</p>
+<p>| --- | --- |</p>
+<p>| <code>SKILL.md</code> | 寫圖的規格契約與流程（揀圖種、驗證、交付） |</p>
+<p>| <code>bin/archify.mjs</code> | Node 渲染 CLI（<code>doctor</code>、<code>start</code>、<code>code-analysis prepare</code>、<code>story pptx</code> 等） |</p>
+<p>| <code>renderers/</code>、<code>schemas/</code>、<code>shared/</code> | 10 種圖的渲染器與結構驗證器 |</p>
+<p>| <code>references/</code> | 12 份作者指南（版面、品牌、Explainer、Story、PR 審閱等） |</p>
+<p>| <code>modules/code-analysis</code> | 程式碼倉庫診斷（耦合、循環依賴、熱點） |</p>
+<p>| <code>examples/</code>、<code>recipes/</code> | 官方示例 JSON 同做法 |</p>
+<h2>🔥 賣點／厲害的地方</h2><ul>
+<li>801 個結構驗證器＋渲染器內建，輸出前會檢查，減少「畫錯欄位」。</li>
+<li>產物係<b>單一 HTML 檔</b>，完全離線，<code>Shift+E</code> 可直接在瀏覽器拖拉修改，支援 <code>.excalidraw</code> 同（CLI 限）<code>.pptx</code> 匯出。</li>
+<li>10 種圖＋4 種風格 Explainer＋Story 簡報，唔使另外開設計工具。</li>
+<li><code>code-analysis</code> 可以掃 repo 畫出依賴圖、指出循環同熱點，並連返源碼位置。</li>
+<li>無 API key、無帳戶、無背景服務；<code>doctor</code> 一鍵自檢。</li>
+</ul>
+<h2>🎯 幾時會用到</h2><ul>
+<li>想同人解釋一個系統點運作（例如快取未命中流程）。</li>
+<li>有一份設計文件，想變成睇得明的流程圖／時序圖。</li>
+<li>想快速睇一個 repo 的模組關係同耦合問題。</li>
+<li>要交報告或簡報，需要可離線打開、可改的圖。</li>
+</ul>
+<h2>🚧 限制／不適用</h2><ul>
+<li>唔係儀表板（dashboard）或數據視覺化工具。</li>
+<li>只係 Skill＋CLI，冇 Python 版渲染器；Hermes 要裝 Node 才可跑（本機 Node 26 已合資格）。</li>
+<li><code>archify-pr</code> 伴侶技能（PR 自動提議畫圖）唔在 release zip 內，本機未安裝。</li>
+<li>語言支援視圖種而定；複雜 repo 仍要靠代理逐步讀碼。</li>
+</ul>
+<h2>🔧 需要額外準備</h2><ul>
+<li>不用帳戶、不用金鑰。Node.js ≥18 已具備。</li>
+<li>預設會做一個輕量更新提示檢查；想完全唔聯網可設 <code>ARCHIFY_UPDATE_CHECK_DISABLED=1</code>。</li>
+</ul>
+<h2>💡 對你目前的情況</h2><p><b>建議：保留</b>。已通過 <code>archify doctor</code>（全部 ok，Archify is ready）。做系統圖／流程圖時直接叫代理「用 archify skill」即可。</p>
+<h2>🔗 想查看原文</h2><p>同資料夾的 <code>SKILL.md</code>、<code>references/</code>、<code>examples/</code>；CLI 用法 <code>archify</code> 或 <code>node bin/archify.mjs</code>。</p>
+<p style="margin-top:26px"><a class="chip" href="../skills/">← 返回 Skill 圖鑑</a></p>
+</article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由 0 到收費：Ollama、LiteLLM、Supabase、Stripe、Postiz — 工具指南</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap"><article class="guide"><div style="color:var(--mut);font-size:13px"><a href="../guides/index.html">← 工具指南</a></div>
+<h1>由 0 到收費：Ollama、LiteLLM、Supabase、Stripe、Postiz</h1><p style="color:var(--mut)">研究本地化、後台一個週末起好、收款用 Stripe、排程用 Postiz。</p>
+<div class="verdict"><b>一句結論：</b>先不要自建重型基建。本地用 <b>Ollama + Qwen3</b> 做研究寫稿，<b>LiteLLM</b> 做供應商路由；MVP 後台用 <b>Supabase</b> 或 <b>PocketBase</b>；收費用已接的 <b>Stripe</b>；排程用 <b>Postiz</b>（要 Docker）。</div>
+<h2>組件</h2>
+<table><tr><th>層</th><th>推薦</th><th>價錢</th><th>備註</th></tr>
+<tr><td>本地 LLM</td><td>Ollama + Qwen3 8B（4-bit）</td><td>免費</td><td>6GB VRAM 可跑；寫稿、分類、整理</td></tr>
+<tr><td>多供應商路由</td><td>LiteLLM</td><td>免費開源</td><td>一個 API 切換 Ollama／OpenAI／DeepSeek／PPX，方便按成本走</td></tr>
+<tr><td>任務佇列</td><td>原型：資料表；出街：Temporal 或 Celery + Redis</td><td>免費</td><td>原型唔好太早重裝</td></tr>
+<tr><td>後台 DB／Auth／Storage</td><td>Supabase（內部：PostgreSQL）、PocketBase（單檔）</td><td>免費層夠試</td><td>南非／<br>記得查資料地區；或自架 Postgres + Cloudflare R2（10GB 免費）</td></tr>
+<tr><td>收款</td><td>Stripe（已連接）</td><td>香港本地卡約 3.4%＋HK$2.35</td><td>可建 Payment Link；動錢前先問你</td></tr>
+<tr><td>多平台排程</td><td>Postiz（AGPL-3.0）</td><td>自架免費</td><td>要 Docker；約 30 分鐘起好</td></tr>
+<tr><td>分析</td><td>PostHog / Plausible（自架）</td><td>免費自架</td><td>MVP 先用簡單事件追蹤</td></tr>
+</table>
+<h2>我建議的順序</h2>
+<ol><li>第 1 步：Ollama + Qwen3 + LiteLLM（一個下午）→ 研究同寫稿本地化。</li><li>第 2 步：Supabase 項目 + Stripe 付款連結 → 第一個會員計劃。</li><li>第 3 步：Docker + Postiz → 自動排程。</li><li>第 4 步：Temporal 只係出貨前才上，唔好一開始就搞。</li></ol>
+
+<p style="margin-top:24px"><a class="chip" href="../guides/index.html">← 返回工具指南</a></p></article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

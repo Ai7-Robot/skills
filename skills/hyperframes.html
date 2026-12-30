@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HTML 轉影片框架 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<article class="skill">
+<div style="color:var(--mut);font-size:13px"><a href="../skills/">← Skill 圖鑑</a> / 影音</div>
+<div class="cover">🎬</div>
+<h1>HTML 轉影片框架</h1>
+<div style="color:var(--mut)">skill 名：<code>hyperframes</code> · 作者：heygen/hyperframes</div>
+<p class="lead"><p>用 HTML、CSS、JavaScript 同可定時動畫寫一個畫面，再逐格對準時間軸渲染成<b>每次結果一致</b>的 MP4 影片；代理可以像改網頁一樣改影片，唔需要 React。</p></p>
+<span class="badge b-ok">建議保留</span>
+<h2>📦 裡面有什麼</h2><p>| 部分 | 內容 |</p>
+<p>| --- | --- |</p>
+<p>| <code>SKILL.md</code> | 總則：渲染契約、工作循環、每類影片要準備乜 |</p>
+<p>| <code>references/</code> | 17 份專題：格式、動作、聲音、字幕、疊加層、分鏡、審閱、外掛安裝等 |</p>
+<p>| <code>scripts/plugin-cli.mjs</code> | skill 內呼叫 CLI 的橋接腳本 |</p>
+<p>| <code>assets/</code> | 模板素材 |</p>
+<h2>🔥 賣點／厲害的地方</h2><ul>
+<li>暫停時間軸逐格 seek 再截圖，所以<b>渲染可重現</b>（每次一樣），適合自動化管線。</li>
+<li>用網頁技術做動態圖像，取代 After Effects 類工具。</li>
+<li>寫好即可以互動預覽、lint/check 驗證版面，再輸出 MP4/WebM。</li>
+<li>Apache-2.0 開源，本地 CLI 免費；雲端渲染／HeyGen 帳戶只係可選。</li>
+<li>同一套 HTML 可同時做預覽同最終輸出。</li>
+</ul>
+<h2>🎯 幾時會用到</h2><ul>
+<li>想做開場片、解說片、字幕卡、數據圖表動畫。</li>
+<li>想用程式生成影片，而非手動剪片。</li>
+<li>想把一份簡報或文件變成影片。</li>
+<li>想為 PR／更新日誌做示範短片。</li>
+</ul>
+<h2>🚧 限制／不適用</h2><ul>
+<li>需要 Node ≥22.19 同 FFmpeg（兩樣本機都有）；第一次渲染要下載 chrome-headless-shell（約一百幾 MB）。</li>
+<li>本機可用記憶體偏低（doctor 顯示約 1.7GB 可用），高解析度或長片可能失敗，建議短片先試。</li>
+<li>轉錄（whisper）、本地配音（Kokoro）、本地背景音樂（MusicGen）全部未安裝，屬可選。</li>
+<li>影片分享、雲端渲染、Pro 模板需要 HeyGen 帳戶／付費，本次冇開通。</li>
+</ul>
+<h2>🔧 需要額外準備</h2><ul>
+<li>不需要 API key；CLI 已裝在 <code>HERMES\tools\hyperframes</code>，wrapper 已設 <code>HYPERFRAMES_NO_TELEMETRY=1</code> 停用使用統計。</li>
+<li>渲染時會自動下載 headless Chrome；如要人聲字幕才需另裝 whisper.cpp。</li>
+</ul>
+<h2>💡 對你目前的情況</h2><p><b>建議：保留</b>。CLI <code>hyperframes --version</code> → 0.10.81，<code>doctor</code> 大部分通過（Chrome 首次渲染才下載）。做短片可用；長片或高負載渲染要留意記憶體。</p>
+<h2>🔗 想查看原文</h2><p>同資料夾的 <code>SKILL.md</code>、<code>references/</code>；CLI 幫助 <code>hyperframes --help</code>。</p>
+<p style="margin-top:26px"><a class="chip" href="../skills/">← 返回 Skill 圖鑑</a></p>
+</article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

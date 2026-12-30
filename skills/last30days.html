@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>近 30 日跨來源話題研究 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<article class="skill">
+<div style="color:var(--mut);font-size:13px"><a href="../skills/">← Skill 圖鑑</a> / 研究</div>
+<div class="cover">🔎</div>
+<h1>近 30 日跨來源話題研究</h1>
+<div style="color:var(--mut)">skill 名：<code>last30days</code> · 作者：mvanhorn</div>
+<p class="lead"><p>一句話題目，就幫你搜出近 30 日各大平台的討論，整理成一份有日期、有來源引用的研究簡報。</p></p>
+<span class="badge b-ok">建議保留</span>
+<h2>📦 裡面有什麼</h2><ul>
+<li><code>SKILL.md</code> 主流程；<code>references/</code> 各種來源指引；<code>scripts/</code> 搜尋引擎、簡報與設定腳本</li>
+<li>覆蓋 Reddit、Hacker News、Polymarket，另可按設定加入 X、YouTube、TikTok、Instagram、LinkedIn、GitHub 等</li>
+<li>首次使用有設定步驟（可只啟用免 Key 來源）</li>
+</ul>
+<h2>🔥 賣點／厲害的地方</h2><ul>
+<li>免費來源免 API Key 已經可用（Reddit、Hacker News、Polymarket 等）</li>
+<li>輸出帶日期與引用，方便核實</li>
+<li>官方有 Hermes 安裝說明；repo 活躍（近 30 日 ≥100 次提交，issue 關閉率 97%）</li>
+</ul>
+<h2>🎯 幾時會用到</h2><ul>
+<li>想知某個題目最近一個月大家點講、有咩新動向（例如「AI 自動交易最近的討論」）</li>
+<li>需要快速跨平台研究摘要</li>
+</ul>
+<h2>🚧 限制／不適用</h2><ul>
+<li>要更廣平台或更多數據，部分來源需要付費 API Key（可選）</li>
+<li>首次設定可能會問你同意讀取瀏覽器 cookie（X 登入狀態）；不提供亦可使用免費來源</li>
+<li>不是深度刮取工具（例如逐條留言挖掘要另外配合其他工具）</li>
+</ul>
+<h2>🔧 需要額外準備</h2><ul>
+<li>Python 3.12+（已可用）；yt-dlp（可選，YouTube 用）；可選 API Key（免 Key 來源不需要）</li>
+</ul>
+<h2>💡 對你目前的情況</h2><p><b>建議</b>：保留，只使用免 Key 來源起步；不要貼任何 Key 到對話。如要先測試，講「用 last30days 查某題目」。</p>
+<h2>🔗 想查看原文</h2><p>同一資料夾 <code>SKILL.md</code>、<code>references/</code>、<code>scripts/</code>；官方另有 <code>HERMES_SETUP.md</code> 於原 repo。</p>
+<p style="margin-top:26px"><a class="chip" href="../skills/">← 返回 Skill 圖鑑</a></p>
+</article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

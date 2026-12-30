@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>影片生成模型點揀？Wan 2.2、LTX-2.5、FramePack — 工具指南</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap"><article class="guide"><div style="color:var(--mut);font-size:13px"><a href="../guides/index.html">← 工具指南</a></div>
+<h1>影片生成模型點揀？Wan 2.2、LTX-2.5、FramePack</h1><p style="color:var(--mut)">RTX 3050 6GB 跑唔跑得？邊個授權可以商用？一篇講清。</p>
+<p>做 Creator Platform，鏡頭生成係最大成本。好消息：2026 年的開源影片模型已經夠用；壞消息：開源模型嘅<strong>權重授權</strong>同你嘅預算，處處係伏。以下用你部 RTX 3050 6GB 做準則。</p>
+<div class="verdict"><b>一句結論：</b>本地用 <b>Wan 2.2 TI2V-5B</b>（Apache-2.0）試手感；正式出貨用平價 API（Wan 2.6 Flash 約 US$0.025／秒）。FramePack 係 6GB 唯一「官方寫明」可跑嘅長片方案，但慢。</div>
+<h2>對比表</h2>
+<table><tr><th>模型</th><th>賣點</th><th>最低 VRAM</th><th>有聲？</th><th>授權</th><th>對你</th></tr>
+<tr><td><b>Wan 2.2 TI2V-5B</b></td><td>阿里開源；LoRA 生態最大；720p</td><td>8GB（5B 量化可更低）</td><td>否</td><td>Apache-2.0 ✅</td><td><b>首選本地試</b></td></tr>
+<tr><td><b>FramePack</b>（Hunyuan 13B）</td><td>圖生片最長 60 秒</td><td><b>6GB</b>（官方）</td><td>否</td><td>權重條款未清晰 ⚠️</td><td>可試；商用前查</td></tr>
+<tr><td>LTX-2.5（22B）</td><td>影片＋聲音同步、可到 4K</td><td>16–32GB</td><td>✅</td><td>年收 &lt;US$10M 免費 ⚠️</td><td>要雲 API</td></tr>
+<tr><td>Kandinsky 6.0 Video</td><td>有聲＋對嘴</td><td>12GB+</td><td>✅</td><td>MIT ✅</td><td>12GB 卡再考慮</td></tr>
+<tr><td>LongCat-Video</td><td>分鐘級長片（續接）</td><td>較高</td><td>否</td><td>MIT ✅</td><td>值得留意</td></tr>
+<tr><td>HunyuanVideo 1.5</td><td>騰訊 8.3B</td><td>14GB（offload）</td><td>否</td><td><b>排除 EU／UK／KR 等</b> ❌</td><td><b>避開</b></td></tr>
+<tr><td>MiniMax H3</td><td>最強開源之一</td><td>33B</td><td>✅</td><td>排除美歐英韓 ❌</td><td><b>避開</b></td></tr>
+</table>
+<h2>成本卡（2026-12 公開價快照）</h2>
+<table><tr><th>供應商</th><th>每 30 秒 720p 無聲鏡頭</th><th>換算</th></tr>
+<tr><td>Wan 2.6 Flash 720p</td><td>約 HK$5.85</td><td>每格成本最低，適合 90% 鏡頭</td></tr>
+<tr><td>Seedance 2.5 720p</td><td>約 HK$54.10</td><td>貴十倍；只留給關鍵鏡頭</td></tr>
+<tr><td>本地 Wan 2.2 / FramePack</td><td>電費＋時間</td><td>6GB 卡慢：FramePack 實測 12GB 卡約 20 分鐘／5 秒</td></tr>
+</table>
+<h2>地雷</h2>
+<ul><li><b>「開源」唔等於「商用」</b>：HunyuanVideo 1.5、MiniMax H3 都有地域排除條款。</li><li><b>6GB 卡唔好追大模型</b>：12B 以上基本要 offload 到系統 RAM，慢十倍。</li><li><b>首日用 API 比本地快</b>：Wan 2.6 Flash 30 秒 ≈ HK$5.85，唔值得為省錢搞一晚。</li></ul>
+<h2>我建議點用</h2>
+<ol><li>短期：本地裝 ComfyUI + Wan 2.2 5B（quantized）試 prompt；出貨用 Wan 2.6 Flash API。</li><li>一枚片 90% 鏡頭用 Wan Flash、2–3 個關鍵鏡頭用 Seedance。成本即時減半。</li><li>長片（>10 秒）用 Wan 2.2 + 尾格續接，或評估 LongCat-Video。</li></ol>
+<p style="color:var(--mut);font-size:13px">資料來源：公開比較文章／供應商公開價（2026-12 快照），屬規劃參考，以實際接入日為準。</p>
+
+<p style="margin-top:24px"><a class="chip" href="../guides/index.html">← 返回工具指南</a></p></article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

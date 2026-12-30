@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>轉錄、字幕、時間碼、剪接：WhisperX + HyperFrames + FFmpeg 實用組合 — 工具指南</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap"><article class="guide"><div style="color:var(--mut);font-size:13px"><a href="../guides/index.html">← 工具指南</a></div>
+<h1>轉錄、字幕、時間碼、剪接：WhisperX + HyperFrames + FFmpeg 實用組合</h1><p style="color:var(--mut)">一句一句有時間碼，才可以「改一幕唔重做全片」。</p>
+<div class="verdict"><b>一句結論：</b>用 faster-whisper 轉錄 → WhisperX 對齊時間碼 → HyperFrames 做動態字幕同版面 → FFmpeg 合成。全部開源、本機可做。</div>
+<h2>工具表</h2>
+<table><tr><th>工具</th><th>做什麼</th><th>授權</th><th>你部機</th></tr>
+<tr><td>faster-whisper（已裝）</td><td>語音轉文字（CTranslate2）</td><td>MIT</td><td>CPU 可跑（medium 較慢）；CUDA 更快</td></tr>
+<tr><td>WhisperX</td><td>逐詞時間碼、說話人分離</td><td>BSD</td><td>需要 GPU 或較慢 CPU</td></tr>
+<tr><td>HyperFrames（已裝 0.10.81）</td><td>HTML → MP4 動態圖表、字幕、動態排版</td><td>Apache-2.0</td><td>Node OK；首次渲染下載 headless Chrome</td></tr>
+<tr><td>FFmpeg（已有）</td><td>剪、合、壓縮、抽音</td><td>LGPL/GPL</td><td>已裝</td></tr>
+<tr><td>PySceneDetect</td><td>鏡頭切分（分鏡自動化）</td><td>BSD</td><td>輕量</td></tr>
+</table>
+<h2>流程</h2>
+<ol>
+<li><code>ffmpeg -i input.mkv -vn -ar 16000 -ac 1 audio.wav</code></li>
+<li>faster-whisper / WhisperX 出字幕（SRT＋JSON，含每詞時間）</li>
+<li>HyperFrames 讀 JSON 生成字幕動畫＋圖表版面，輸出 HTML→MP4</li>
+<li>FFmpeg 把原片、字幕、配音合併；保留原音軌版本方便重做</li>
+</ol>
+<h2>注意</h2>
+<ul><li>Whisper 對粵語混中英嘅錯字要人手校對；重要主張要逐句對來源。</li><li>HyperFrames 需 Chromium headless（第一次渲染才下載）。</li><li>編號字幕不可太長；用兩行以內。</li></ul>
+
+<p style="margin-top:24px"><a class="chip" href="../guides/index.html">← 返回工具指南</a></p></article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>

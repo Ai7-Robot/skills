@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆向工程萬事通 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skill 圖鑑：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html">Ai7<span>·Skills</span></a>
+<a class="n" href="../skills/">Skill 圖鑑</a><a class="n" href="../guides/">工具指南</a><a class="n" href="../scenes/">生意場景</a>
+<span class="sp"></span>
+<button class="tg" onclick="tg()">🌓</button>
+</div></header>
+<main class="wrap">
+<article class="skill">
+<div style="color:var(--mut);font-size:13px"><a href="../skills/">← Skill 圖鑑</a> / 工具</div>
+<div class="cover">🧰</div>
+<h1>逆向工程萬事通</h1>
+<div style="color:var(--mut)">skill 名：<code>reverse-engineer-anything</code> · 作者：morluto/rea</div>
+<p class="lead"><p>讓 AI 代理「拆開」一個已編譯的軟件睇內裡：由二進位檔、Electron／JavaScript 應用、網站、.NET 組件、Android APK、固件，到執行時記憶體同網絡請求，都可以抽出函式、模組關係、端點等證據，並指出「查過乜、未查乜」。</p></p>
+<span class="badge b-ok">建議保留</span><span class="badge b-w">macOS 限定</span>
+<h2>📦 裡面有什麼</h2><p>| 部分 | 內容 |</p>
+<p>| --- | --- |</p>
+<p>| <code>SKILL.md</code> | 主流程：幾時用 REA、幾時唔用、如何揀工具同引用證據 |</p>
+<p>| <code>references/*.md</code> | 9 份專題：連線排錯、原生與封裝檔、JavaScript/Electron、Android、桌面程式、執行時觀察、環境（AgentEnv）等 |</p>
+<p>| 配套 CLI／MCP | 同套件提供 <code>rea</code> 命令（288 個工具級子命令）及 <code>rea mcp</code> 伺服器 |</p>
+<h2>🔥 賣點／厲害的地方</h2><ul>
+<li>一條命令做一次分析，證據可存檔再餵去下一條命令（Evidence 機制），答案有根據。</li>
+<li>範圍極廣：native、Electron/JS、網站、.NET、APK、固件、錄製流量都覆蓋。</li>
+<li>同一個引擎可經 CLI 或 MCP 用，代理唔使綁死某個 IDE。</li>
+<li>明確要求代理講出「今次查過什麼、邊度未確認」，減少憑空猜測。</li>
+<li>MIT 開源，無收費或帳戶要求。</li>
+</ul>
+<h2>🎯 幾時會用到</h2><ul>
+<li>「呢個 App 個複製功能點樣做？」想知某個功能背後實作。</li>
+<li>手上只有 exe／APK／網站包，冇原始碼但要理解行為。</li>
+<li>兩個版本比較，睇邊個模組改過。</li>
+<li>想由證據重建一個功能俾自己項目用。</li>
+</ul>
+<h2>🚧 限制／不適用</h2><ul>
+<li>唔係用嚟做普通原始碼倉庫的架構分析（嗰啲用一般檔案工具即可）。</li>
+<li>深入反編譯要另外安裝引擎（Ghidra／Hopper／IDA／JADX）；本機目前全部未配置，所以只能用輕量路徑（JS/HTTPS 抓取、清單、APK 解析等）。</li>
+<li>部分功能限制於 Linux／macOS（例如 Kuna、GDB／Rizin 動態分析）；Windows 上 Frida 安裝腳本被 npm 攔截，記憶體讀取類功能未就緒。</li>
+<li>只可用於你有權分析的軟件。</li>
+</ul>
+<h2>🔧 需要額外準備</h2><ul>
+<li>本機已有 Node 26 同 npm 套件，已裝好；<b>不需</b> API key 或帳戶。</li>
+<li>要深入反編譯才需自行安裝 Ghidra（需 JDK 25+）或 jadx-headless-mcp JAR，屬可選。</li>
+</ul>
+<h2>💡 對你目前的情況</h2><p><b>建議：保留</b>。核心 CLI 已可用（<code>rea --version</code> → 7.2.0，<code>rea doctor</code> 正常回應），適合「睇二進位／APK 做乜」類問題。深層反編譯引擎按需要再裝，唔急。</p>
+<h2>🔗 想查看原文</h2><p>同資料夾的 <code>SKILL.md</code> 及 <code>references/</code>（另可睇套件內 <code>README.md</code>、<code>docs/</code>）。</p>
+<p style="margin-top:26px"><a class="chip" href="../skills/">← 返回 Skill 圖鑑</a></p>
+</article></main>
+<footer><div class="wrap">Ai7 · Skills Gallery — 由 Hermes 自動生成，資料來自本機 227 個 skill 的中文說明。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+
+</body></html>
