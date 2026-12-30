@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>設計翻新與評分 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2026-12-30</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap">
+<article class="skill">
+<div class="crumb"><a href="../skills/">← Skill 圖鑑</a> / 其他</div>
+<span class="kicker">其他 · pbakaus</span>
+<h1>設計翻新與評分</h1>
+<div class="meta"><span>skill：<code>impeccable</code></span><span>pbakaus</span><span class="badge b-ok">建議保留</span></div>
+<div class="cover" aria-hidden="true"><svg viewBox="0 0 400 148" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="148" fill="#0f0f0e"/><circle cx="195" cy="33" r="13" fill="none" stroke="#a3a3a3" stroke-opacity="0.50" stroke-width="2"/><circle cx="195" cy="33" r="22" fill="none" stroke="#a3a3a3" stroke-opacity="0.42" stroke-width="2"/><circle cx="195" cy="33" r="32" fill="none" stroke="#a3a3a3" stroke-opacity="0.34" stroke-width="2"/><circle cx="195" cy="33" r="42" fill="none" stroke="#a3a3a3" stroke-opacity="0.26" stroke-width="2"/><circle cx="195" cy="33" r="51" fill="none" stroke="#a3a3a3" stroke-opacity="0.18" stroke-width="2"/>
+<text x="384" y="26" text-anchor="end" font-family="Newsreader,Georgia,serif" font-size="20" font-style="italic" fill="#a3a3a3" fill-opacity=".75">他</text>
+</svg></div>
+<div class="pull"><p>先替你現有網頁打分，再逐項翻新，專門去除「一眼睇得出係 AI 整」的味道。</p></div>
+<h2>可以做到什麼（具體例子）</h2><p>用它，你可以：新網站上線前評分／翻新；把舊網頁或 AI 生成頁面升級；我哋的 Skills 網站本身都可以用它評分。</p>
+<h2>裡面有什麼</h2><ul>
+<li><code>SKILL.md</code>：設計審查流程與評分準則</li>
+<li><code>reference/</code>：涵蓋排版、字體、顏色、間距、動效、無障礙等分項指南</li>
+<li><code>scripts/</code>：可選的瀏覽器實測腳本（live-browser）；不改動檔案就只用文字指南</li>
+</ul>
+<h2>賣點／厲害的地方</h2><ul>
+<li>用專業設計師的檢查清單評審：字體、層級、對比、留白、手機版，40 分制打分</li>
+<li>評分之後直接改 HTML/CSS，保留原資訊（如菜名、價錢）不亂改</li>
+<li>可當「網站上線前最後一關」</li>
+</ul>
+<h2>幾時會用到</h2><ul>
+<li>新網站上線前評分／翻新</li>
+<li>把舊網頁或 AI 生成頁面升級</li>
+<li>我哋的 Skills 網站本身都可以用它評分</li>
+</ul>
+<h2>限制／不適用</h2><ul>
+<li>只做網頁介面設計，不做品牌 Logo、影片</li>
+<li>評語與改法以英文為主</li>
+<li>部分功能（live-browser）需要開瀏覽器自動化權限，未啟用</li>
+</ul>
+<h2>需要額外準備</h2><ul>
+<li>不需要 Key、不需要付費；不需要 Docker</li>
+<li>要我自己讀 reference 再改你的 HTML／CSS</li>
+</ul>
+<h2>對你目前的情況</h2><p><b>建議保留</b>：直接幫到「開放新網站收費」同「今朝兩個網頁」的質素管理。</p>
+<h2>原文章節</h2><div class="sec-chips"><span>Setup</span><span>Modes</span><span>Commands</span></div>
+<h2>想查看原文</h2><p>同一資料夾內的 <code>SKILL.md</code>，或 GitHub：https://github.com/pbakaus/impeccable</p>
+<hr><a class="btn" href="../skills/">← 返回 Skill 圖鑑</a>
+</article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
