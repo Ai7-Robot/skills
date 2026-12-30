@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 年度 GitHub 十大開源項目：邊個真勁，邊個高估？ — 工具指南</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2026-12-30</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap"><article class="guide"><div class="crumb"><a href="../guides/index.html">← 工具指南</a></div>
+<span class="kicker"><b></b> PLAYBOOK</span><h1>2026 年度 GitHub 十大開源項目：邊個真勁，邊個高估？</h1><p style="color:var(--mut);font-size:17px">參考一支盤點影片的旁白，用「榜單＋我哋實裝狀態」逐個講。</p>
+<p>一支影片盤點 2026 年 GitHub star 增長最快的前 50 個開源項目。結論好簡單：<b>前 20 名全部同 AI Agent 有關</b>，前 50 名有 40 個。以下用佢個榜單，逐個講重點，再對照我們手上的安裝狀態。<i>（數字為影片引述，我未獨立核對。）</i></p>
+<h2>第 1 名 · REA（+51 萬星）</h2>
+<p><b>係乜：</b>Reverse Engineer Anything，逆向工程工具箱；把 IDA、Ghidra、jadx 等工具用 MCP 統一餵給 Agent，無源碼都拆得明一個軟件。</p>
+<p><b>我們狀態：</b>✅ 已安裝（core 7.2.0，<code>rea</code> 指令），反編譯引擎按需未配置。</p>
+<h2>第 2 名 · OpenClaw（+39 萬星）</h2>
+<p><b>係乜：</b>「小龍蝦」。接入 WhatsApp／Telegram 等即時通訊，有心跳、定時任務、長期記憶，令 Agent 變成 24 小時 AI 員工。</p>
+<p><b>影片評語：</b>爆紅靠「人人都可以有自己的 AI 助理」，但創始人不審核 AI 提交的代碼，功能膨脹；今年 8 月大重構後熱度不再。</p>
+<p><b>我們狀態：</b>❌ 未安裝（本機用 Hermes Desktop，架構不同）。</p>
+<h2>第 3 名 · Matt Pocock Skills（+35 萬星）</h2>
+<p><b>係乜：</b>前端大神 Matt Pocock 的 skill 倉。最紅係 <b>grilling</b>：AI 反過來問你 25 條問題，把需求徹底對齊（把問答題變選擇題）。其他：<b>to-spec</b>（對話變規格書）、<b>to-tickets</b>（垂直切片任務）、<b>retro</b>（覆盤）。</p>
+<p><b>我們狀態：</b>✅ 已安裝 39 個（grilling、to-spec、to-tickets、retro）。</p>
+<h2>第 4 名 · SuperPowers（+33 萬星）</h2>
+<p><b>係乜：</b>把整套軟件開發流程（brainstorm → 計劃 → worktree → 子代理 → TDD）自動化；AI 按你身處的階段自動叫用對應 skill，不用記名。</p>
+<p><b>我們狀態：</b>❌ 未安裝。</p>
+<h2>第 5 名 · ECC（+33 萬星）</h2>
+<p><b>係乜：</b>Everything Claude Code：完整 agent 性能系統（skills、agents、hooks、rules）；最有趣是「本能」——用 hooks 記錄操作、重複出現的行為自動變成 instinct。</p>
+<p><b>我們狀態：</b>✅ 已裝 25 個精選 skill（其餘 304 個存 references，hooks 未啟用）。</p>
+<h2>第 6–10 名（簡報）</h2>
+<ul>
+<li><b>DeepSeek Harness（+30 萬星）</b>：「大模型 + Harness = Agent」；一切皆插件。</li>
+<li><b>自動進化型 Agent 平台（+28 萬星）</b>：強調定時任務、長期記憶。</li>
+<li><b>Karpathy 的 AI 編程心得（+24 萬星）</b>：把一篇長文整理成 60 幾行 skill。</li>
+<li><b>Ponytail（+22 萬星）</b>：令 AI 好似老油條程序員咁思考。</li>
+<li><b>多 Agent 管理工具（+21 萬星）</b>：一個 GUI 整合 Claude Code、Codex、Gemini CLI，支援 worktree 並行開發。</li>
+</ul>
+<h2>其他上榜而我們已裝的</h2>
+<p><b>Graphify（+16.4 萬星）</b> ✅ ｜ <b>Impeccable（+13 萬星）</b> ✅ ｜ <b>Matt 系列、Agency Agents、Anthropic Skills</b> ✅</p>
+<h2>我嘅看法</h2>
+<ul>
+<li>榜單印證一件事：今年真正有價值唔係模型，而係「skill／流程／代理編排」。</li>
+<li>我們已裝了榜上約一半，唔使追星星；重點係用得上（例如 REA 拆軟件、grilling 問清需求）。</li>
+<li>值得補裝：<b>SuperPowers</b>（自動流程）；其他等你的 Creator Platform 開工再算。</li>
+</ul>
+<p style="color:var(--dim);font-size:13px">來源：YouTube 年度盤點影片（2026-12-30 用本機 Whisper 轉錄）；安裝狀態以本機實際為準。</p>
+
+<hr><a class="btn" href="../guides/index.html">← 返回工具指南</a></article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2026-12-30 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
