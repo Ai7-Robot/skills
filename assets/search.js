@@ -1,6 +1,6 @@
 
 (function(){
-  var q=document.getElementById('q'), res=document.getElementById('results');
+  var q=document.getElementById('q'), res=document.getElementById('results')||document.getElementById('qres');
   var catsel=document.getElementById('cat'), authsel=document.getElementById('auth'), count=document.getElementById('count');
   if(!window.INDEX_URL) return;
   fetch(window.INDEX_URL).then(r=>r.json()).then(data=>{
