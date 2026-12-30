@@ -22,7 +22,7 @@
 <h1>Open Design 本地設計工作台</h1>
 <div class="meta"><span>skill：<code>open-design</code></span><span>作者：nexu-io/open-design</span><span class="chip acc">設計</span><span class="badge b-ok">建議保留</span></div>
 <div class="pull"><p>Open Design 係一個「本地優先」嘅 AI 設計工作台：你用一句需求，佢就配搭你部機上面已有嘅 coding agent（Claude Code、Codex、Hermes 等），幫你出網站原型、簡報、儀表板、動態圖像同設計系統。附帶 171 個官方設計 skill，可當參考資料直接抄用。</p></div>
-<h2>📦 裡面有什麼</h2><p>| 部分 | 白話 |</p>
+<h2>裡面有什麼</h2><p>| 部分 | 白話 |</p>
 <p>| --- | --- |</p>
 <p>| 桌面程式 | Electron 介面（已裝喺 tools\open-design，v0.27.4） |</p>
 <p>| <code>od</code> 指令 | 同一套功能嘅終端機入口（daemon、plugin、MCP、automation 等） |</p>
@@ -30,33 +30,33 @@
 <p>| 設計系統 | 151 套品牌設計系統（Stripe、Apple、Linear 等） |</p>
 <p>| 設計模板／提示詞 | 15 套簡報模板、36 個主題、93 條可直接複製嘅提示詞 |</p>
 <p>| 外掛 | 官方 plugin 目錄（本機未安裝） |</p>
-<h2>🔥 賣點／厲害的地方</h2><ul>
+<h2>賣點／厲害的地方</h2><ul>
 <li>完全本地優先，原始碼 Apache-2.0，設計 skill 同模板可逐個打開睇、逐個改。</li>
 <li>唔綁死單一模型：你 PATH 上面邊個 agent CLI 都認得，總共支援 26 個 CLI。</li>
 <li>171 個 skill 唔使裝完整 app 都可以直接當寫作／設計參考（本機已複製一份出嚟）。</li>
 <li>有 MCP server 同 <code>od</code> CLI，其他 agent 可以直接讀你本機 Open Design 專案檔案。</li>
 <li>設計系統數量多（151 套），做品牌一致嘅原型好方便。</li>
 </ul>
-<h2>🎯 幾時會用到</h2><ul>
+<h2>幾時會用到</h2><ul>
 <li>想快速出一個有品牌風格嘅網頁原型或儀表板。</li>
 <li>要整雜誌風 HTML 簡報，想參考現成模板。</li>
 <li>想睇人哋點寫「設計評審」「設計簡報」嘅 agent 提示。</li>
 <li>需要一套 Stripe／Apple 風格嘅顏色字體規範。</li>
 <li>想用 Hermes 直接叫 Open Design 出圖（要另外配 MCP 或 API key）。</li>
 </ul>
-<h2>🚧 限制／不適用</h2><ul>
+<h2>限制／不適用</h2><ul>
 <li>程式本身唔包任何 AI 模型：冇安裝 coding agent CLI、又冇 API key（BYOK）嘅話，只可以瀏覽 skill、模板同設計系統，唔會生成到成品。</li>
 <li>雲端版（OpenDesign Cloud）同 Pro 方案要付費，本機安裝冇用到。</li>
 <li>Windows 安裝包未有簽章，SmartScreen 會警告「未知發佈者」；只可從官方 GitHub Releases 下載。</li>
 <li>由原始碼建置要 Node ~24 同 pnpm 10.33，本機 Node 26 唔對版，所以只用官方安裝包。</li>
 <li>第一次開 <code>od</code> 會起本機 daemon（背景服務），用完要自行關。</li>
 </ul>
-<h2>🔧 需要額外準備</h2><ul>
+<h2>需要額外準備</h2><ul>
 <li>一個已登入嘅 coding agent CLI（例如本機如有 <code>claude</code>／<code>codex</code>／<code>hermes</code>），或者喺設定填 BYOK API key（OpenAI、Anthropic、Gemini、Ollama、LM Studio 等）。呢部分未配置，屬「待模型／Key」。</li>
 <li>Node.js 只係 <code>od</code> CLI 需要（本機已有 v26，實測可跑 <code>od --help</code>）。</li>
 </ul>
-<h2>💡 對你目前的情況</h2><p>建議保留：程式已裝好（約 1.1GB），<code>od --help</code> 正常。核心價值其實係嗰 171 個 skill 同 151 套設計系統，已經抽咗出嚟放喺 <code>HERMES\tools\open-design\od-skills</code>，唔使開 app 都用到。想真正生成作品，就要配一個 agent CLI 或 key；暫時標記「待模型／Key」。</p>
-<h2>🔗 想查看原文</h2><ul>
+<h2>對你目前的情況</h2><p>建議保留：程式已裝好（約 1.1GB），<code>od --help</code> 正常。核心價值其實係嗰 171 個 skill 同 151 套設計系統，已經抽咗出嚟放喺 <code>HERMES\tools\open-design\od-skills</code>，唔使開 app 都用到。想真正生成作品，就要配一個 agent CLI 或 key；暫時標記「待模型／Key」。</p>
+<h2>想查看原文</h2><ul>
 <li>官方 repo：https://github.com/nexu-io/open-design</li>
 <li>本機 README／QUICKSTART：<code>HERMES\tools\open-design\resources\open-design\</code>（app 資源）側；副本在 <code>HERMES\tools\open-design\docs\README.md</code>、<code>QUICKSTART.md</code>、<code>windows-troubleshooting.md</code></li>
 <li>個別 skill 原文：<code>HERMES\tools\open-design\od-skills\&lt;name&gt;\SKILL.md</code></li>
