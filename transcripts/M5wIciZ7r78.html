@@ -1,0 +1,722 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>旁白：Claude Code 之父公開最新 AI 技巧：4 個觀念｜Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5"><style>
+.thero{padding:26px 0 8px;border-bottom:1px solid var(--line)}
+.thero .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.thero h1{font-family:'Newsreader','Noto Serif TC',serif;font-size:34px;line-height:1.25;margin:6px 0 8px;color:var(--tx)}
+.thero .vmeta{font-size:12px;color:var(--dim)}
+.tnav{margin:12px 0 0;font-size:13px}
+.tnav a{color:var(--accent);margin-right:14px}
+.tsec{margin:26px 0}
+.tsec h2{font-family:'Newsreader','Noto Serif TC',serif;font-size:22px;border-top:1px solid var(--line);padding-top:16px;color:var(--tx)}
+.tbody p.tline{font-size:14.5px;line-height:1.85;color:var(--tx2);margin:4px 0}
+.ts{color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums}
+.tnote{font-size:12px;color:var(--dim);margin:10px 0 0}
+</style>
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2027-01-01</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap"><section class="thero"><p class="kicker">AI7 · 影片旁白</p><h1>Claude Code 之父公開最新 AI 技巧：4 個觀念</h1>
+<p class="vmeta">Heison | AI 學習 · 2026-12-26 · 30:48</p>
+<p class="tnav"><a href="https://youtu.be/M5wIciZ7r78" target="_blank" rel="noopener">看原片 ↗</a><a href="../videos.html">← 回影片庫</a></p></section>
+<section class="tsec" id="zh"><h2>中文翻譯</h2><div class="tbody"><p class="tline"><span class="ts">00:00</span> 創造出Claude Code的負責人Boris Cherny</p>
+<p class="tline"><span class="ts">00:03</span> 最近在專訪與X平台上</p>
+<p class="tline"><span class="ts">00:05</span> 公開了他最新的12個AI Agent工作習慣</p>
+<p class="tline"><span class="ts">00:08</span> 當新一代主力模型推出時</p>
+<p class="tline"><span class="ts">00:11</span> 例如升級到Opus 5.5</p>
+<p class="tline"><span class="ts">00:13</span> 他們團隊做的第一件事不是繼續加規則</p>
+<p class="tline"><span class="ts">00:16</span> 而是直接刪掉了Claude Code的裡面</p>
+<p class="tline"><span class="ts">00:18</span> 超過80%的系統提示詞</p>
+<p class="tline"><span class="ts">00:30</span> 这跟我们大多数人使用AI的习惯完全相反</p>
+<p class="tline"><span class="ts">00:34</span> 大家回想一下</p>
+<p class="tline"><span class="ts">00:35</span> 平常遇到AI做错格式</p>
+<p class="tline"><span class="ts">00:37</span> 或者漏算一栏数字的时候</p>
+<p class="tline"><span class="ts">00:39</span> 我们的直觉反应</p>
+<p class="tline"><span class="ts">00:40</span> 是不是打开规则档</p>
+<p class="tline"><span class="ts">00:42</span> 多补两行禁令</p>
+<p class="tline"><span class="ts">00:43</span> 或者把提示词写成十几步的超长清单</p>
+<p class="tline"><span class="ts">00:46</span> 结果规则档越写越厚</p>
+<p class="tline"><span class="ts">00:48</span> 累计的数字就会更加快</p>
+<p class="tline"><span class="ts">00:50</span> 所以我们就把这些数字</p>
+<p class="tline"><span class="ts">00:52</span> 全部写成一百多</p>
+<p class="tline"><span class="ts">00:53</span> 然后再写成一百多</p>
+<p class="tline"><span class="ts">00:54</span> 然后再写成一百多</p>
+<p class="tline"><span class="ts">00:56</span> 然后再写成一百多</p>
+<p class="tline"><span class="ts">00:57</span> 結果規則檔越寫越厚,累積到一兩千行之後,AI反而越來越常忘記前面的規定。</p>
+<p class="tline"><span class="ts">01:04</span> 你自己也比以前親手做還要累,為什麼我們拼命不規則卻越用越卡?</p>
+<p class="tline"><span class="ts">01:09</span> 創造工具的人反而敢直接砍掉八成的就職令呢?</p>
+<p class="tline"><span class="ts">01:13</span> 今天這支影片,我們就把Boris這些最新的訪談與文章解釋清楚。</p>
+<p class="tline"><span class="ts">01:18</span> 加上我自己這一年每天用AI Agent採過的坑,</p>
+<p class="tline"><span class="ts">01:21</span> 把他的12個工作習慣變成一般上班族</p>
+<p class="tline"><span class="ts">01:24</span> 在使用AIagent時都能應用的4個觀念</p>
+<p class="tline"><span class="ts">01:28</span> 第一個觀念是怎麼定規矩跟下指令</p>
+<p class="tline"><span class="ts">01:31</span> 把公司不能妥協的底線鎖死</p>
+<p class="tline"><span class="ts">01:34</span> 只把限制AI思考的中間死步驟放開</p>
+<p class="tline"><span class="ts">01:37</span> 第二個觀念是怎麼教會AI自己做極端壓力測試來把關</p>
+<p class="tline"><span class="ts">01:43</span> 不再靠你每天下班當人工校隊</p>
+<p class="tline"><span class="ts">01:46</span> 第三個觀念是怎麼把越寫越肥的規則檔</p>
+<p class="tline"><span class="ts">01:49</span> 受生成目錄地圖</p>
+<p class="tline"><span class="ts">01:51</span> 並把固定重複的工作</p>
+<p class="tline"><span class="ts">01:52</span> 搬到背景自動完成</p>
+<p class="tline"><span class="ts">01:54</span> 第四個觀念</p>
+<p class="tline"><span class="ts">01:55</span> 則是借掉把任務切得太碎的舊習慣</p>
+<p class="tline"><span class="ts">01:58</span> 學會交辦整套大任務</p>
+<p class="tline"><span class="ts">02:00</span> 同時用互動圖表快速掌握全局</p>
+<p class="tline"><span class="ts">02:03</span> 我們就用企業續約時的客戶提案這個例子</p>
+<p class="tline"><span class="ts">02:06</span> 一步步講解示範</p>
+<p class="tline"><span class="ts">02:07</span> 先幫你把背後的底層原因拆解清楚</p>
+<p class="tline"><span class="ts">02:11</span> 為什麼你半年前學到的提示詞好習慣</p>
+<p class="tline"><span class="ts">02:14</span> 放到今天反而會拖慢AI呢</p>
+<p class="tline"><span class="ts">02:16</span> Boris在最新發表的長文裡</p>
+<p class="tline"><span class="ts">02:18</span> 給出了一組非常關鍵的對照數字</p>
+<p class="tline"><span class="ts">02:21</span> 在2025年3月的時候</p>
+<p class="tline"><span class="ts">02:23</span> 模型單靠自己能連續做完的任務長度</p>
+<p class="tline"><span class="ts">02:27</span> 換算成上班族的工時大概只有50分鐘</p>
+<p class="tline"><span class="ts">02:30</span> 差不多就是幫你改好一封信</p>
+<p class="tline"><span class="ts">02:32</span> 整理一張小表格</p>
+<p class="tline"><span class="ts">02:33</span> 任務一拉長</p>
+<p class="tline"><span class="ts">02:34</span> 它就很容易做不出理想效果</p>
+<p class="tline"><span class="ts">02:36</span> 可是到了現在</p>
+<p class="tline"><span class="ts">02:37</span> 最新模型單次能自主完成的任務跨度</p>
+<p class="tline"><span class="ts">02:41</span> 已經拉長到30到40個小時</p>
+<p class="tline"><span class="ts">02:43</span> 它在專房裡更直接提到</p>
+<p class="tline"><span class="ts">02:45</span> 整個Crotocode的產品已經連續一年百分之百由AI自己寫出來了</p>
+<p class="tline"><span class="ts">02:50</span> 其實是100%的產品</p>
+<p class="tline"><span class="ts">02:53</span> 基本上,所有的實際的Code 寫上Claude Code</p>
+<p class="tline"><span class="ts">02:59</span> 是用AI的</p>
+<p class="tline"><span class="ts">03:02</span> 換句話說,AI模型的大腦已經連跳了好幾集</p>
+<p class="tline"><span class="ts">03:06</span> 但是你我平常交辦工作的方式</p>
+<p class="tline"><span class="ts">03:09</span> 其實還停留在那個只能撐50分鐘的舊時代</p>
+<p class="tline"><span class="ts">03:12</span> 在Y Combinator的專訪裡</p>
+<p class="tline"><span class="ts">03:14</span> Boris提到一個很有意思的概念</p>
+<p class="tline"><span class="ts">03:16</span> 叫做Product Overhang</p>
+<p class="tline"><span class="ts">03:18</span> 中文可以理解成能力懸置</p>
+<p class="tline"><span class="ts">03:42</span> 意思就是現在的新模型本身早就具備自己規劃</p>
+<p class="tline"><span class="ts">03:46</span> 自己插錯的能力了</p>
+<p class="tline"><span class="ts">03:48</span> 反而是人類在外面套上去的那些舊規則跟死步驟</p>
+<p class="tline"><span class="ts">03:51</span> 也就是工程上常講的Scaffolding輔助音甲</p>
+<p class="tline"><span class="ts">03:55</span> 擋在中間讓模型發揮不出真正的實力</p>
+<p class="tline"><span class="ts">03:58</span> 你可以把它想像成小朋友4歲學騎腳踏車時</p>
+<p class="tline"><span class="ts">04:01</span> 裝在後輪兩邊的那兩顆輔助輪</p>
+<p class="tline"><span class="ts">04:04</span> 4歲的時候裝著輔助輪能防摔</p>
+<p class="tline"><span class="ts">04:07</span> 非常實用</p>
+<p class="tline"><span class="ts">04:08</span> 但是等到他長到16歲,已經會騎公路車爬坡了</p>
+<p class="tline"><span class="ts">04:12</span> 如果你還把那兩顆短短的輔助輪鎖在後輪上</p>
+<p class="tline"><span class="ts">04:16</span> 他只要一轉彎就會被輔助輪撕撕頂住,根本騎不快</p>
+<p class="tline"><span class="ts">04:19</span> 搞懂為什麼舊規則會卡住新模型之後</p>
+<p class="tline"><span class="ts">04:22</span> 下面我們就直接來看第一個觀念</p>
+<p class="tline"><span class="ts">04:25</span> 第一個觀念是怎麼定規矩跟下指令</p>
+<p class="tline"><span class="ts">04:28</span> 這個觀念的核心重點非常清楚</p>
+<p class="tline"><span class="ts">04:31</span> 在真實的公司工作裡</p>
+<p class="tline"><span class="ts">04:32</span> 千萬不要一刀切把所有規矩都刪掉</p>
+<p class="tline"><span class="ts">04:35</span> 而是要把公司不能妥協的硬底线跟具体的数字标准实时锁住</p>
+<p class="tline"><span class="ts">04:40</span> 只把限制AI怎么查资料</p>
+<p class="tline"><span class="ts">04:42</span> 怎么思考的中间史步骤删掉放开</p>
+<p class="tline"><span class="ts">04:45</span> 听到这里你心里面一定会有一个很实际的疑问</p>
+<p class="tline"><span class="ts">04:48</span> AI天生是有随机性的</p>
+<p class="tline"><span class="ts">04:50</span> 他做事情可能非常快</p>
+<p class="tline"><span class="ts">04:52</span> 但是也很大机会在某个细节突然做错</p>
+<p class="tline"><span class="ts">04:55</span> 如果你的公司做事要求非常严谨</p>
+<p class="tline"><span class="ts">04:57</span> 每份档案都必须合乎公司架构</p>
+<p class="tline"><span class="ts">04:59</span> 那一旦放弃详细的保姆师步骤指令</p>
+<p class="tline"><span class="ts">05:01</span> 会不会反而做出一堆不符合公司要求的错东西呢</p>
+<p class="tline"><span class="ts">05:05</span> 其實給AI發揮空間跟守住公司嚴謹度完全不衝突</p>
+<p class="tline"><span class="ts">05:09</span> 關鍵是你不能把所有工作混為一談</p>
+<p class="tline"><span class="ts">05:12</span> 而是要把公司的任務清楚分成三個區塊來處理</p>
+<p class="tline"><span class="ts">05:15</span> 第一個區塊是完全不需要動腦判斷</p>
+<p class="tline"><span class="ts">05:18</span> 每一步路徑都百分之百固定的傳送工作</p>
+<p class="tline"><span class="ts">05:21</span> 比方說客戶在網站填完表單</p>
+<p class="tline"><span class="ts">05:24</span> 系統把聯絡資料寫進客戶名單</p>
+<p class="tline"><span class="ts">05:26</span> 再照預算金額分派給對應的業務同事</p>
+<p class="tline"><span class="ts">05:30</span> 這種根本不需要AI發揮創意</p>
+<p class="tline"><span class="ts">05:32</span> 只求每次路線完全一模一樣的是</p>
+<p class="tline"><span class="ts">05:35</span> 直接用一支固定程式腳本來跑</p>
+<p class="tline"><span class="ts">05:37</span> 最穩當</p>
+<p class="tline"><span class="ts">05:38</span> 本來就不該交給AI自由發揮</p>
+<p class="tline"><span class="ts">05:40</span> 第二個區塊</p>
+<p class="tline"><span class="ts">05:41</span> 是模型不可能自己猜到的公司背景</p>
+<p class="tline"><span class="ts">05:44</span> 品牌格式跟量化底線</p>
+<p class="tline"><span class="ts">05:46</span> 這一塊不但不能刪</p>
+<p class="tline"><span class="ts">05:48</span> 反而一定要明確鎖死</p>
+<p class="tline"><span class="ts">05:50</span> 有人直接做過一個很實際的對照測試</p>
+<p class="tline"><span class="ts">05:52</span> 把自己的舊規則跟技能全部拿掉</p>
+<p class="tline"><span class="ts">05:55</span> 叫新模型重新做一份教學指南</p>
+<p class="tline"><span class="ts">05:58</span> 結果發現</p>
+<p class="tline"><span class="ts">05:59</span> 沒有舊規則綁住之後</p>
+<p class="tline"><span class="ts">06:01</span> 新模型自己拆解出來的內容架構確實更聰明</p>
+<p class="tline"><span class="ts">06:05</span> 但是公司原本固定的業手、圖片、排版格式跟結尾連結也跟著全部不見了</p>
+<p class="tline"><span class="ts">06:10</span> 所以你看 Boris 自己的做法也很清楚</p>
+<p class="tline"><span class="ts">06:13</span> 他會把團隊最核心的標準寫成幾份簡短獨立的原則檔</p>
+<p class="tline"><span class="ts">06:17</span> 分別講清楚產品原則、視覺原則跟安全邊界</p>
+<p class="tline"><span class="ts">06:21</span> 讓 AI 照著團隊的規矩走</p>
+<p class="tline"><span class="ts">06:23</span> 不用靠自己亂猜</p>
+<p class="tline"><span class="ts">06:25</span> 同時他會給出能直接算對錯的量化驗收標準</p>
+<p class="tline"><span class="ts">06:29</span> 像他在範例裡寫的</p>
+<p class="tline"><span class="ts">06:30</span> 按下藍色按鈕後</p>
+<p class="tline"><span class="ts">06:32</span> 頁面必須在500毫秒內載入完成</p>
+<p class="tline"><span class="ts">06:34</span> 你自己不斷測試調整到達標為止</p>
+<p class="tline"><span class="ts">06:37</span> 那什麼才是第三個區塊</p>
+<p class="tline"><span class="ts">06:39</span> 也就是真正該刪掉放開的寶母室中間死步驟呢</p>
+<p class="tline"><span class="ts">06:42</span> 答案就是不要替AI規定它</p>
+<p class="tline"><span class="ts">06:45</span> 中間先看哪一個存什麼臨時檔</p>
+<p class="tline"><span class="ts">06:48</span> 怎麼一步步思考的過程</p>
+<p class="tline"><span class="ts">06:50</span> 像以前舊模型能力不夠的時候</p>
+<p class="tline"><span class="ts">06:52</span> 處理一個偶爾出錯的項目</p>
+<p class="tline"><span class="ts">06:54</span> 你得把每一步寫死</p>
+<p class="tline"><span class="ts">06:56</span> 先檢查每個項目跑五次</p>
+<p class="tline"><span class="ts">06:58</span> 把結果寄進文字檔 再開新程序核對</p>
+<p class="tline"><span class="ts">07:01</span> 最後列清單等 我同意要修哪幾個</p>
+<p class="tline"><span class="ts">07:03</span> 但是現在模型變聰明了</p>
+<p class="tline"><span class="ts">07:05</span> 就像Boris在專訪裡講的</p>
+<p class="tline"><span class="ts">07:07</span> 他現在的新寫法 直接講最終目標</p>
+<p class="tline"><span class="ts">07:09</span> 找出所有不穩定項目的根本原因並修好</p>
+<p class="tline"><span class="ts">07:12</span> 直接去讀後台記錄抓問題</p>
+<p class="tline"><span class="ts">07:14</span> 每週定期執行</p>
+<p class="tline"><span class="ts">07:28</span> 我們很難建造產品</p>
+<p class="tline"><span class="ts">07:30</span> 但也許這就能改變成我用的計劃</p>
+<p class="tline"><span class="ts">07:33</span> 我用計劃的方式是</p>
+<p class="tline"><span class="ts">07:34</span> 接受這個測試</p>
+<p class="tline"><span class="ts">07:36</span> 現在我的計劃是</p>
+<p class="tline"><span class="ts">07:38</span> 保持高溫度 保持永遠的保持</p>
+<p class="tline"><span class="ts">07:41</span> 講到刪掉多餘規則</p>
+<p class="tline"><span class="ts">07:43</span> 這件事我自己之前在調整長篇</p>
+<p class="tline"><span class="ts">07:45</span> 與排版工作流的時候</p>
+<p class="tline"><span class="ts">07:47</span> 就節節時時採過一次坑</p>
+<p class="tline"><span class="ts">07:49</span> 以前每次看到AI做出來的畫面</p>
+<p class="tline"><span class="ts">07:51</span> 或版面有一點不合心意</p>
+<p class="tline"><span class="ts">07:53</span> 我就打開規則檔</p>
+<p class="tline"><span class="ts">07:54</span> 多加一條硬規定工具</p>
+<p class="tline"><span class="ts">07:56</span> 資料夾裡也陸陸續續塞了100多個技能</p>
+<p class="tline"><span class="ts">07:59</span> 結果規矩越疊越厚</p>
+<p class="tline"><span class="ts">08:00</span> 整個系統反而變得綁手綁腳</p>
+<p class="tline"><span class="ts">08:03</span> 做出來的畫面越來越生硬</p>
+<p class="tline"><span class="ts">08:05</span> 甚至因為裝了太多技能撐爆了系統空間</p>
+<p class="tline"><span class="ts">08:08</span> 連我平常最常用的幾個足力設定都被硬生生擠掉了</p>
+<p class="tline"><span class="ts">08:12</span> 後來我很下心</p>
+<p class="tline"><span class="ts">08:13</span> 把多餘的就限制跟50個用不到的技能全部移走</p>
+<p class="tline"><span class="ts">08:16</span> 只鎖住最核心的視覺規範跟品質底線</p>
+<p class="tline"><span class="ts">08:19</span> 結果AI做出來的質感反而一下子提升了非常多</p>
+<p class="tline"><span class="ts">08:23</span> 你可以把它想像成趕時間搭計程車去機場</p>
+<p class="tline"><span class="ts">08:26</span> 早上10點半前抵達第二行下,車資控制在800塊以內,這是必須鎖死的公司目標跟數字底線。</p>
+<p class="tline"><span class="ts">08:33</span> 但是如果你坐在後座,每100公尺就規定司機現在打右轉燈,切進內線,時速保持50,這就是多餘的包幕死步驟。</p>
+<p class="tline"><span class="ts">08:42</span> 萬一前面剛好挖馬路封閉,司機照你的死命令開過去反而整台車卡死,現在你打開工作視窗,把這個做法直接套進每月底要準備的企業續約客戶提案裡,看實際差別。</p>
+<p class="tline"><span class="ts">08:55</span> 這份客戶提案平常要做的事很典型</p>
+<p class="tline"><span class="ts">08:57</span> 讀取客戶過去一季的用量表跟客服記錄</p>
+<p class="tline"><span class="ts">09:01</span> 算出三種續約報價</p>
+<p class="tline"><span class="ts">09:02</span> 做成網頁版的方案比較頁</p>
+<p class="tline"><span class="ts">09:04</span> 最後把跟進性寫好放進草稿俠</p>
+<p class="tline"><span class="ts">09:07</span> 過去的保姆士就寫法</p>
+<p class="tline"><span class="ts">09:09</span> 是你一步一步規定AI</p>
+<p class="tline"><span class="ts">09:10</span> 第一步打開用兩表的第三欄算平均</p>
+<p class="tline"><span class="ts">09:13</span> 第二步純淨臨時文字檔</p>
+<p class="tline"><span class="ts">09:15</span> 第三步停下來</p>
+<p class="tline"><span class="ts">09:16</span> 等我回覆同意之後</p>
+<p class="tline"><span class="ts">09:18</span> 你再幫我打八五折</p>
+<p class="tline"><span class="ts">09:19</span> 結果這家即將續約的客戶</p>
+<p class="tline"><span class="ts">09:21</span> 剛好有一筆客服補償的跨記者底金</p>
+<p class="tline"><span class="ts">09:24</span> 記載表格第四欄</p>
+<p class="tline"><span class="ts">09:25</span> 因為你實時規定它</p>
+<p class="tline"><span class="ts">09:27</span> 只讀第三欄</p>
+<p class="tline"><span class="ts">09:28</span> 存零失檔</p>
+<p class="tline"><span class="ts">09:29</span> AI就真的只看第三欄</p>
+<p class="tline"><span class="ts">09:31</span> 完全漏掉第四欄那筆折抵金</p>
+<p class="tline"><span class="ts">09:33</span> 最後算出一份金額全措的客戶提案</p>
+<p class="tline"><span class="ts">09:36</span> 現在大家看一下畫面上的新寫法</p>
+<p class="tline"><span class="ts">09:38</span> 你只要附上公司的提案視覺原則檔</p>
+<p class="tline"><span class="ts">09:41</span> 不規定它中間先讀哪一欄</p>
+<p class="tline"><span class="ts">09:44</span> 而是直接鎖死最終成品</p>
+<p class="tline"><span class="ts">09:45</span> 跟三個明確的數字標準</p>
+<p class="tline"><span class="ts">09:47</span> 第一個標準</p>
+<p class="tline"><span class="ts">09:48</span> 掃描資料夾裡所有的表格跟客服記錄</p>
+<p class="tline"><span class="ts">09:51</span> 抓出過去一季</p>
+<p class="tline"><span class="ts">09:53</span> 用量成長超過20%的亮點放進提案開頭</p>
+<p class="tline"><span class="ts">09:56</span> 第二個標準</p>
+<p class="tline"><span class="ts">09:57</span> 試算月角、年角跟升級三種方案</p>
+<p class="tline"><span class="ts">10:00</span> 扣除所有歷史折抵之後</p>
+<p class="tline"><span class="ts">10:02</span> 每一種方案的毛利率都不得低於35%</p>
+<p class="tline"><span class="ts">10:05</span> 而且年角總價必須比月角省下至少一成</p>
+<p class="tline"><span class="ts">10:08</span> 第三個標準</p>
+<p class="tline"><span class="ts">10:09</span> 網頁版方案比較頁套用公司品牌版型</p>
+<p class="tline"><span class="ts">10:12</span> 在手機螢幕打開滑動不超過兩個畫面高度</p>
+<p class="tline"><span class="ts">10:16</span> 最後把跟進性停在超稿下</p>
+<p class="tline"><span class="ts">10:18</span> 大家看一下螢幕跑出來的結果</p>
+<p class="tline"><span class="ts">10:20</span> 沒有死步驟綁住之後</p>
+<p class="tline"><span class="ts">10:22</span> AI自己掃描整份表格時,主動發現了第四欄</p>
+<p class="tline"><span class="ts">10:25</span> 那比克服者底筋並納入計算</p>
+<p class="tline"><span class="ts">10:28</span> 毛利底線跟公司版型也全部符合要求</p>
+<p class="tline"><span class="ts">10:31</span> 不過走到這裡,下一個問題馬上就來了</p>
+<p class="tline"><span class="ts">10:33</span> 中間過程放手讓AI自己走</p>
+<p class="tline"><span class="ts">10:36</span> 萬一它的隨機性發作還是算錯數字或者排壞了版面</p>
+<p class="tline"><span class="ts">10:40</span> 你到底要怎麼保證做出來的東西百分之百</p>
+<p class="tline"><span class="ts">10:43</span> 符合公司嚴謹的要求呢?</p>
+<p class="tline"><span class="ts">10:45</span> 這就要靠第二個觀念</p>
+<p class="tline"><span class="ts">10:46</span> 幫AI裝上一道真正的檢查把關</p>
+<p class="tline"><span class="ts">10:50</span> 第二個觀念是用來克服AI隨機性</p>
+<p class="tline"><span class="ts">10:53</span> 守住公司嚴謹品質最關鍵的一步</p>
+<p class="tline"><span class="ts">10:55</span> 這個觀念的核心重點先講在最前面</p>
+<p class="tline"><span class="ts">10:58</span> 你一定要教會AI自己檢查成果</p>
+<p class="tline"><span class="ts">11:01</span> 但是真正的檢查</p>
+<p class="tline"><span class="ts">11:02</span> 絕對不是在對話框裡水口問他一句</p>
+<p class="tline"><span class="ts">11:05</span> 你確定你做的東西都沒錯嗎</p>
+<p class="tline"><span class="ts">11:07</span> 只要你用口頭問的</p>
+<p class="tline"><span class="ts">11:09</span> AI幾乎百分之百會很有禮貌的回答你</p>
+<p class="tline"><span class="ts">11:12</span> 我都檢查過了完全沒問題</p>
+<p class="tline"><span class="ts">11:14</span> 但是你把檔案點開細看</p>
+<p class="tline"><span class="ts">11:15</span> 錯誤照樣留在裡面</p>
+<p class="tline"><span class="ts">11:17</span> 真正有效的自檢方式</p>
+<p class="tline"><span class="ts">11:19</span> 是必須幫AI裝上一套極端壓力測試的機制</p>
+<p class="tline"><span class="ts">11:22</span> 這就像軟體公司開發完一個應用程式之後</p>
+<p class="tline"><span class="ts">11:25</span> 不會只聽工程師口頭保證沒問題</p>
+<p class="tline"><span class="ts">11:28</span> 而是會請人模仿黑客</p>
+<p class="tline"><span class="ts">11:29</span> 走進去故意攻擊</p>
+<p class="tline"><span class="ts">11:31</span> 輸入亂馬找漏洞</p>
+<p class="tline"><span class="ts">11:32</span> 看看能不能把系統弄壞</p>
+<p class="tline"><span class="ts">11:34</span> 或者你可以把它想像成行李箱</p>
+<p class="tline"><span class="ts">11:36</span> 工廠的出廠品質測試</p>
+<p class="tline"><span class="ts">11:37</span> 工人裝好輪子之後</p>
+<p class="tline"><span class="ts">11:39</span> 品管人員絕對不是口頭問一句</p>
+<p class="tline"><span class="ts">11:41</span> 螺絲索緊了沒</p>
+<p class="tline"><span class="ts">11:42</span> 而是直接把裝滿重物的行李箱丟上震動台</p>
+<p class="tline"><span class="ts">11:46</span> 猛烈搖晃10分鐘</p>
+<p class="tline"><span class="ts">11:47</span> 再從樓梯推下去摔一遍</p>
+<p class="tline"><span class="ts">11:50</span> 確認輪子沒有掉下來才准出場</p>
+<p class="tline"><span class="ts">11:52</span> 在實務上</p>
+<p class="tline"><span class="ts">11:53</span> 這種故意拿極端狀況去撞擊成品的做法</p>
+<p class="tline"><span class="ts">11:57</span> 叫做 edge case</p>
+<p class="tline"><span class="ts">11:58</span> 也就是極端邊界測試</p>
+<p class="tline"><span class="ts">12:00</span> 先抓準故意試著弄壞它這個核心重點</p>
+<p class="tline"><span class="ts">12:04</span> 你再來看 Boris 的專訪</p>
+<p class="tline"><span class="ts">12:05</span> 就會瞬間明白為什麼它特別強調</p>
+<p class="tline"><span class="ts">12:08</span> 讓 AI 有能力自己驗證成果</p>
+<p class="tline"><span class="ts">12:11</span> 是這份清單裡唯一一條跟一年前一樣重要</p>
+<p class="tline"><span class="ts">12:14</span> 甚至到今天更關鍵的鐵律</p>
+<p class="tline"><span class="ts">12:17</span> 也是拉开顶尖使用者跟一般人差距最大的地方</p>
+<p class="tline"><span class="ts">12:20</span> 像他在访谈里就分享了自己亲手跑的一个实验</p>
+<p class="tline"><span class="ts">12:24</span> 他叫Cloud 把原本略显笨重的桌面软体</p>
+<p class="tline"><span class="ts">12:27</span> 整套用苹果原生语言重新写一遍</p>
+<p class="tline"><span class="ts">12:30</span> 他并没有写几千字的步骤教AI怎么做</p>
+<p class="tline"><span class="ts">12:33</span> 只给了一个非常严格的字件条件</p>
+<p class="tline"><span class="ts">12:35</span> 在云端虚拟电脑里同时打开旧版跟新版软体</p>
+<p class="tline"><span class="ts">12:39</span> 自己截图一个像素一个像素比对画面</p>
+<p class="tline"><span class="ts">12:43</span> 只要新旧两个版本长得不一样就不准停下来</p>
+<p class="tline"><span class="ts">12:46</span> 結果這條任務整整連續跑了14到15天</p>
+<p class="tline"><span class="ts">12:49</span> AI一路自己截圖找破綻</p>
+<p class="tline"><span class="ts">12:51</span> 自己修到畫面對其為止</p>
+<p class="tline"><span class="ts">12:53</span> And the verification I think is probably the single most important thing that people do not get right</p>
+<p class="tline"><span class="ts">12:58</span> Fortuitely</p>
+<p class="tline"><span class="ts">12:59</span> I want you to run the electron app in the Mac virtual machine</p>
+<p class="tline"><span class="ts">13:03</span> Screenshot it</p>
+<p class="tline"><span class="ts">13:05</span> And then look pixel by pixel</p>
+<p class="tline"><span class="ts">13:07</span> Compare it to the Swift version</p>
+<p class="tline"><span class="ts">13:10</span> Don&#x27;t stop until you&#x27;re done</p>
+<p class="tline"><span class="ts">13:11</span> It&#x27;s been a little over two weeks</p>
+<p class="tline"><span class="ts">13:13</span> So it&#x27;s like 14 days 15 days</p>
+<p class="tline"><span class="ts">13:15</span> 那如果不寫軟體,你平常在公司做簡報、報表跟提案</p>
+<p class="tline"><span class="ts">13:20</span> 要怎麼做出這種壓力測試呢?</p>
+<p class="tline"><span class="ts">13:22</span> 大家看一下畫面上 Boris 公開的那份 Verify 字檢技能圓圖</p>
+<p class="tline"><span class="ts">13:26</span> 拆開來看其實完全不複雜</p>
+<p class="tline"><span class="ts">13:28</span> 從頭到尾就只有三個步驟</p>
+<p class="tline"><span class="ts">13:30</span> 第一步,把做出來的成品真正打開跑一遍</p>
+<p class="tline"><span class="ts">13:34</span> 絕對不准只靠文字想像推演</p>
+<p class="tline"><span class="ts">13:36</span> 第二步就是最核心的壓力測試</p>
+<p class="tline"><span class="ts">13:39</span> 它在圓圖裡直接寫著</p>
+<p class="tline"><span class="ts">13:41</span> 試著弄壞你剛做好的東西</p>
+<p class="tline"><span class="ts">13:43</span> 故意塞進超長或奇怪的資料</p>
+<p class="tline"><span class="ts">13:45</span> 故意按中途取消</p>
+<p class="tline"><span class="ts">13:46</span> 故意重複執行兩次</p>
+<p class="tline"><span class="ts">13:48</span> 看看成品會不會當場露餡</p>
+<p class="tline"><span class="ts">13:50</span> 第三步 要求AI老師回報</p>
+<p class="tline"><span class="ts">13:52</span> 剛剛實際跑了什麼測試</p>
+<p class="tline"><span class="ts">13:54</span> 親眼看到了什麼結果</p>
+<p class="tline"><span class="ts">13:56</span> 並搭配自動審查機制</p>
+<p class="tline"><span class="ts">13:58</span> 先讓另一個AI角色</p>
+<p class="tline"><span class="ts">13:59</span> 當黑臉挑完毛病修好</p>
+<p class="tline"><span class="ts">14:01</span> 才交到人手上</p>
+<p class="tline"><span class="ts">14:02</span> 這一點我自己之前就吃過非常多次虧</p>
+<p class="tline"><span class="ts">14:05</span> 以前叫AI做完網頁或簡報之後</p>
+<p class="tline"><span class="ts">14:07</span> 如果只口頭問他</p>
+<p class="tline"><span class="ts">14:09</span> 字有沒有超出邊框</p>
+<p class="tline"><span class="ts">14:10</span> 數字有沒有算錯</p>
+<p class="tline"><span class="ts">14:12</span> 他每次都很肯定回答一切正常</p>
+<p class="tline"><span class="ts">14:15</span> 結果打開畫面一看</p>
+<p class="tline"><span class="ts">14:16</span> 字還是擠出框外了</p>
+<p class="tline"><span class="ts">14:18</span> 後來改用兩個很實際的方法</p>
+<p class="tline"><span class="ts">14:20</span> 就算完全沒有IT底子也能輕鬆做得到</p>
+<p class="tline"><span class="ts">14:22</span> 第一直接請AI幫忙寫一支固定檢查腳本純凈資料夾</p>
+<p class="tline"><span class="ts">14:26</span> 凡是算數跟格式對錯一律交給這支腳本去算</p>
+<p class="tline"><span class="ts">14:30</span> 第二規定他交件前必須自己打開成品截圖看過</p>
+<p class="tline"><span class="ts">14:34</span> 沒附上實測截圖跟檢查通過的記錄</p>
+<p class="tline"><span class="ts">14:36</span> 一律不算完成</p>
+<p class="tline"><span class="ts">14:38</span> 光是把口頭確認換成這兩步</p>
+<p class="tline"><span class="ts">14:40</span> 後面的反攻就少了一大半</p>
+<p class="tline"><span class="ts">14:42</span> 回到客戶提案的例子來看</p>
+<p class="tline"><span class="ts">14:44</span> 這套壓力測試馬上就能派上用場</p>
+<p class="tline"><span class="ts">14:46</span> 沒有加檢查之前</p>
+<p class="tline"><span class="ts">14:48</span> AI做好的客戶提案在電腦上看很整齊</p>
+<p class="tline"><span class="ts">14:51</span> 但是只要客戶公司全名特別長切</p>
+<p class="tline"><span class="ts">14:53</span> 到手機畫面就會把爆價欄擠出框外</p>
+<p class="tline"><span class="ts">14:56</span> 甚至小額加購扣掉折抵之後變成復數</p>
+<p class="tline"><span class="ts">14:59</span> AI自己完全沒發現</p>
+<p class="tline"><span class="ts">15:01</span> 加上Verify自檢檔之後</p>
+<p class="tline"><span class="ts">15:03</span> 你只要規定AI交稿前一定要跑完三關</p>
+<p class="tline"><span class="ts">15:06</span> 第一關 跑固定驗算腳本</p>
+<p class="tline"><span class="ts">15:09</span> 核對三個方案加總正確</p>
+<p class="tline"><span class="ts">15:11</span> 沒有零或復數</p>
+<p class="tline"><span class="ts">15:12</span> 而且毛利率守住35%</p>
+<p class="tline"><span class="ts">15:14</span> 把重複計算交給本機固定腳本</p>
+<p class="tline"><span class="ts">15:17</span> 不只徹底消除算數誤差</p>
+<p class="tline"><span class="ts">15:19</span> 還完全不消耗AI額度</p>
+<p class="tline"><span class="ts">15:21</span> 第二關做極端破壞測試</p>
+<p class="tline"><span class="ts">15:24</span> 故意塞入25個字的超長公司名跟零元折扣</p>
+<p class="tline"><span class="ts">15:27</span> 自己開瀏覽器切手機畫面截圖</p>
+<p class="tline"><span class="ts">15:30</span> 檢查有沒有爆版</p>
+<p class="tline"><span class="ts">15:31</span> 第三關</p>
+<p class="tline"><span class="ts">15:32</span> 必須同時附上驗算</p>
+<p class="tline"><span class="ts">15:34</span> 通過記錄跟手機實測截圖</p>
+<p class="tline"><span class="ts">15:36</span> 缺一樣就不准交戒</p>
+<p class="tline"><span class="ts">15:38</span> 大家看一下畫面上的實測結果</p>
+<p class="tline"><span class="ts">15:40</span> AI自己跑完這三關</p>
+<p class="tline"><span class="ts">15:41</span> 當場抓出手機爆板跟復數漏洞</p>
+<p class="tline"><span class="ts">15:44</span> 主動改成上下折疊卡片並修好折扣下線</p>
+<p class="tline"><span class="ts">15:47</span> 重測通過才交給你</p>
+<p class="tline"><span class="ts">15:49</span> 這樣一來</p>
+<p class="tline"><span class="ts">15:49</span> 第一個觀念</p>
+<p class="tline"><span class="ts">15:50</span> 鎖死標準</p>
+<p class="tline"><span class="ts">15:52</span> 放開中間步驟</p>
+<p class="tline"><span class="ts">15:53</span> 加上第二個觀念</p>
+<p class="tline"><span class="ts">15:54</span> 用極端壓力測試</p>
+<p class="tline"><span class="ts">15:56</span> 跟固定驗算腳本拔關</p>
+<p class="tline"><span class="ts">15:57</span> 你就能同時拿到AI的速度</p>
+<p class="tline"><span class="ts">15:59</span> 跟公司的嚴謹品質</p>
+<p class="tline"><span class="ts">16:02</span> 前兩個觀念解決了單次任務的品質</p>
+<p class="tline"><span class="ts">16:04</span> 接著我們來看第三個觀念</p>
+<p class="tline"><span class="ts">16:06</span> 專門解決大家長期用AI一定會碰到的問題</p>
+<p class="tline"><span class="ts">16:10</span> 規則檔越積越亂 人也越盯越累</p>
+<p class="tline"><span class="ts">16:13</span> 這個觀念的核心重點一樣先講清楚</p>
+<p class="tline"><span class="ts">16:15</span> 不要把幾百條歷史規定</p>
+<p class="tline"><span class="ts">16:17</span> 通通塞進同一份巨無霸規則檔裡</p>
+<p class="tline"><span class="ts">16:19</span> 也不要在電腦前同時開五六個視窗當盯場保姆</p>
+<p class="tline"><span class="ts">16:23</span> 而是要把主規則檔受生成一張目錄地圖</p>
+<p class="tline"><span class="ts">16:27</span> 並把固定重複的工作辦到背景排程自動完成</p>
+<p class="tline"><span class="ts">16:31</span> 我們先解決前半段規則檔越寫越肥的問題</p>
+<p class="tline"><span class="ts">16:34</span> 很多人每次遇到小狀況</p>
+<p class="tline"><span class="ts">16:36</span> 就往Colder.md或Agence.md裏多補一條禁令</p>
+<p class="tline"><span class="ts">16:41</span> 用上幾個月後</p>
+<p class="tline"><span class="ts">16:42</span> 裡面塞滿了兩三百條補丁</p>
+<p class="tline"><span class="ts">16:45</span> 因為這份主規則檔</p>
+<p class="tline"><span class="ts">16:46</span> 在每次開新對話的時候</p>
+<p class="tline"><span class="ts">16:48</span> 都會被系統整份塞進AI的大腦裏</p>
+<p class="tline"><span class="ts">16:50</span> 你可以把它想像成辦公室電腦螢幕的邊框上</p>
+<p class="tline"><span class="ts">16:53</span> 貼滿了三百張泛黃的便利貼</p>
+<p class="tline"><span class="ts">16:56</span> 連三年前就印表記卡紙要拍側面兩下都還貼在上面</p>
+<p class="tline"><span class="ts">16:59</span> AI每次開始幫你工作前</p>
+<p class="tline"><span class="ts">17:01</span> 都得先分心讀完這300張不相關的就紙條</p>
+<p class="tline"><span class="ts">17:05</span> 真正重要的核心底線反而被淹沒了</p>
+<p class="tline"><span class="ts">17:08</span> 那不寫成一大包應該怎麼整理最乾淨呢?</p>
+<p class="tline"><span class="ts">17:11</span> 記住兩條最實用的整理原則就夠了</p>
+<p class="tline"><span class="ts">17:14</span> 第一條</p>
+<p class="tline"><span class="ts">17:15</span> 把主規則檔徹底受生成一張目錄地圖</p>
+<p class="tline"><span class="ts">17:18</span> 裡面不要寫一大堆索稅細節</p>
+<p class="tline"><span class="ts">17:20</span> 只寫清楚什麼檔案放在哪裡</p>
+<p class="tline"><span class="ts">17:23</span> 要算報價的時候才去讀報價原則檔</p>
+<p class="tline"><span class="ts">17:25</span> 要排版的時候才去讀視覺原則檔</p>
+<p class="tline"><span class="ts">17:28</span> 這一次用不到的檔案就完全不要讀進來</p>
+<p class="tline"><span class="ts">17:31</span> 第二條更關鍵叫做同一份事實只存唯一一個地方</p>
+<p class="tline"><span class="ts">17:35</span> 其他檔案只指路不重複複製</p>
+<p class="tline"><span class="ts">17:38</span> 比方說公司的最新價目表只存放在唯一一份檔案裡面</p>
+<p class="tline"><span class="ts">17:43</span> 千萬不要同時抄在五份不同的筆記中</p>
+<p class="tline"><span class="ts">17:47</span> 不然將來公司調整價格的時候</p>
+<p class="tline"><span class="ts">17:49</span> 只要漏改其中一份 AI讀到舊的那份</p>
+<p class="tline"><span class="ts">17:52</span> 就會非常有自信的幫你算錯錢</p>
+<p class="tline"><span class="ts">17:55</span> 如果你手邊已經有一份寫得很肥的舊規則檔</p>
+<p class="tline"><span class="ts">17:58</span> 一時不敢一次大刀刪掉八成</p>
+<p class="tline"><span class="ts">18:00</span> 也可以直接請AI幫忙當儲草公在</p>
+<p class="tline"><span class="ts">18:03</span> 對話框裡跟他說</p>
+<p class="tline"><span class="ts">18:04</span> 請幫我檢查這份現有的規則檔</p>
+<p class="tline"><span class="ts">18:07</span> 把新模型已經自己會做</p>
+<p class="tline"><span class="ts">18:09</span> 互相矛盾或者重複的過時條文整理出來刪掉</p>
+<p class="tline"><span class="ts">18:12</span> 這樣既安全又省力</p>
+<p class="tline"><span class="ts">18:14</span> 把規則整理乾淨之後再來解決</p>
+<p class="tline"><span class="ts">18:17</span> 第二個麻煩</p>
+<p class="tline"><span class="ts">18:18</span> 很多人用AI到最後</p>
+<p class="tline"><span class="ts">18:19</span> 電腦上同時開著五六個視窗輪流丁場</p>
+<p class="tline"><span class="ts">18:23</span> 比自己做事還要累</p>
+<p class="tline"><span class="ts">18:24</span> Boris在專訪裡自己提過</p>
+<p class="tline"><span class="ts">18:26</span> 他以前同時開六個分頁</p>
+<p class="tline"><span class="ts">18:28</span> 开到第六个时,第一个又跳出来叫你确认,</p>
+<p class="tline"><span class="ts">18:31</span> 整个体验就像一直在划TikTok短影音一样,</p>
+<p class="tline"><span class="ts">18:34</span> 注意力被切的治理破碎。</p>
+<p class="tline"><span class="ts">18:51</span> 想彻底摆脱这种丁场感,</p>
+<p class="tline"><span class="ts">18:52</span> 其实只需要改做三步。</p>
+<p class="tline"><span class="ts">18:54</span> 第一步,用MCP接通你的文件,</p>
+<p class="tline"><span class="ts">18:58</span> 跟內部資料,讓AI自己讀,得到完整背景。</p>
+<p class="tline"><span class="ts">19:02</span> 不用你一直手動複製貼上。</p>
+<p class="tline"><span class="ts">19:05</span> 第二步,把工作放進Projects跟雲端背景去跑。</p>
+<p class="tline"><span class="ts">19:08</span> 搭配Automode自動放行常規安全動作,</p>
+<p class="tline"><span class="ts">19:11</span> 就算把電腦和尚帶去開會也不會中斷。</p>
+<p class="tline"><span class="ts">19:14</span> 第三步,把每週固定要做的例行工作,</p>
+<p class="tline"><span class="ts">19:17</span> 設成Routines,定期排程,時間一到,自動開始。</p>
+<p class="tline"><span class="ts">19:22</span> 放回客戶提案來看,效果非常明顯。</p>
+<p class="tline"><span class="ts">19:24</span> 資料夾裡只剩20行的目錄地圖,</p>
+<p class="tline"><span class="ts">19:27</span> 只向唯一一份最新價目表跟三份小原則檔</p>
+<p class="tline"><span class="ts">19:30</span> 再設好每週一早上8點的定期排程</p>
+<p class="tline"><span class="ts">19:33</span> 系統會自己掃描未來30天到期的客戶</p>
+<p class="tline"><span class="ts">19:36</span> 做出提案並跑完剛剛的三觀壓力測試</p>
+<p class="tline"><span class="ts">19:39</span> 每週一早上9點你走進辦公室</p>
+<p class="tline"><span class="ts">19:42</span> 通過測試的出稿跟手機截圖</p>
+<p class="tline"><span class="ts">19:44</span> 已經整齊放在待審資料夾等你了</p>
+<p class="tline"><span class="ts">19:46</span> 剛剛拆解的這套做法</p>
+<p class="tline"><span class="ts">19:48</span> 包含把規則檔</p>
+<p class="tline"><span class="ts">19:50</span> 受生成目錄地圖的結構</p>
+<p class="tline"><span class="ts">19:51</span> 還有三步驟的Verify壓力測試邏輯</p>
+<p class="tline"><span class="ts">19:54</span> 大家照著影片裡的方法</p>
+<p class="tline"><span class="ts">19:56</span> 自己動手就能寫出來</p>
+<p class="tline"><span class="ts">19:58</span> 如果你想省掉從頭整理的時間</p>
+<p class="tline"><span class="ts">20:00</span> 我已經把跨工具可以直接套用的</p>
+<p class="tline"><span class="ts">20:02</span> AI4大觀念交辦與自檢實戰指南整理好</p>
+<p class="tline"><span class="ts">20:06</span> 放進Hazen AI實作社裡面的試用開放區</p>
+<p class="tline"><span class="ts">20:09</span> 社群提供7天免費試用</p>
+<p class="tline"><span class="ts">20:12</span> 讓你進來就能直接閱讀跟照著練習</p>
+<p class="tline"><span class="ts">20:14</span> 如果之後想長期跟我們一起系統學習</p>
+<p class="tline"><span class="ts">20:17</span> 成為正式付費會員</p>
+<p class="tline"><span class="ts">20:19</span> 還能解鎖完整的跨工具實戰技能倉庫</p>
+<p class="tline"><span class="ts">20:21</span> 與進階系統課</p>
+<p class="tline"><span class="ts">20:23</span> 每個月有一場現場線上打一支波</p>
+<p class="tline"><span class="ts">20:25</span> 在討論區提問也會獲得回覆</p>
+<p class="tline"><span class="ts">20:28</span> 連結就放在下方的置頂留言</p>
+<p class="tline"><span class="ts">20:31</span> 工具跟規則都理順之後</p>
+<p class="tline"><span class="ts">20:33</span> 我們來看第四個觀念</p>
+<p class="tline"><span class="ts">20:35</span> 這也是很多人覺得用AI</p>
+<p class="tline"><span class="ts">20:37</span> 始終沒有做出明顯效率突破的原因</p>
+<p class="tline"><span class="ts">20:40</span> 這個觀念的核心重點一樣先講清楚</p>
+<p class="tline"><span class="ts">20:42</span> 現在的模型能力每隔幾個月就跳一大級</p>
+<p class="tline"><span class="ts">20:45</span> 最浪費AI的用法就是還停留在一年前的習慣</p>
+<p class="tline"><span class="ts">20:48</span> 把任務切得太碎</p>
+<p class="tline"><span class="ts">20:50</span> 只敢叫它改兩句話或查一個公式</p>
+<p class="tline"><span class="ts">20:53</span> 你應該試著把以前覺得對AI來說太難了的整套完整工作交給它</p>
+<p class="tline"><span class="ts">20:58</span> 只要求它在關鍵決策的分岔點停下來讓你拍板</p>
+<p class="tline"><span class="ts">21:01</span> 同時請它做成互動式的視覺圖表幫你快速看懂全局</p>
+<p class="tline"><span class="ts">21:05</span> 先聽一段Boris在專訪結尾講的非常實在的話</p>
+<p class="tline"><span class="ts">21:23</span> 他說大家總是在網路上找某種神奇秘訣</p>
+<p class="tline"><span class="ts">21:26</span> 但那種東西根本不存在</p>
+<p class="tline"><span class="ts">21:28</span> 真正有效的方法</p>
+<p class="tline"><span class="ts">21:30</span> 是直接丟給模型一個看起來太難的大任務</p>
+<p class="tline"><span class="ts">21:33</span> 再給他一套像你本人一樣檢查成果的工具</p>
+<p class="tline"><span class="ts">21:36</span> 他在文章裡也分享過團隊的真實變化</p>
+<p class="tline"><span class="ts">21:39</span> 早期他們的半年開發計畫要花4-6個月才做的完</p>
+<p class="tline"><span class="ts">21:43</span> 後來說到2-3個月</p>
+<p class="tline"><span class="ts">21:45</span> 最近一份只花1個月就全部完成</p>
+<p class="tline"><span class="ts">21:47</span> 現在一位成員的產出相當於兩年前10-100個人的總和</p>
+<p class="tline"><span class="ts">21:52</span> 把東西做出來的速度甚至比開會寫長期計畫還要快</p>
+<p class="tline"><span class="ts">21:56</span> 如果手邊已經有這麼強的模型</p>
+<p class="tline"><span class="ts">21:58</span> 你卻還是只敢把工作切碎為小事</p>
+<p class="tline"><span class="ts">22:01</span> 你可以把它想像成花高興</p>
+<p class="tline"><span class="ts">22:03</span> 請了一位無星級餐廳的行政主廚進廚房</p>
+<p class="tline"><span class="ts">22:06</span> 結果每天只遞給他一把青蔥</p>
+<p class="tline"><span class="ts">22:08</span> 叫他在旁邊幫你切蔥花 剝蒜頭</p>
+<p class="tline"><span class="ts">22:12</span> 剩下的備料跟炒菜全部還是你自己忙的滿頭大汗</p>
+<p class="tline"><span class="ts">22:15</span> 真正聰明的用法</p>
+<p class="tline"><span class="ts">22:17</span> 是直接把這週五20人企業晚宴的整套菜單規劃</p>
+<p class="tline"><span class="ts">22:21</span> 備料跟試做 整包交給他</p>
+<p class="tline"><span class="ts">22:23</span> 只規定他在主菜要選牛排還是海鮮</p>
+<p class="tline"><span class="ts">22:25</span> 以及總食材預算如果超支</p>
+<p class="tline"><span class="ts">22:28</span> 這兩個關鍵分差點拉你進來拍板</p>
+<p class="tline"><span class="ts">22:30</span> 聽到這裡你可能會擔心</p>
+<p class="tline"><span class="ts">22:32</span> 如果一次交辦整套大任務</p>
+<p class="tline"><span class="ts">22:34</span> AI做出來的報告跟分析結構太複雜</p>
+<p class="tline"><span class="ts">22:37</span> 自己一時看不懂怎麼辦呢?</p>
+<p class="tline"><span class="ts">22:39</span> 這時候就可以直接請AI把結果做成一份</p>
+<p class="tline"><span class="ts">22:41</span> 可以點選篩選的互動視覺圖表</p>
+<p class="tline"><span class="ts">22:44</span> 也就是artifact 或者是一份圖解摘要</p>
+<p class="tline"><span class="ts">22:47</span> 就像請同事站在擺板前面</p>
+<p class="tline"><span class="ts">22:49</span> 一邊指著圖表一邊把系統架構跟方案優缺點講給你聽一樣</p>
+<p class="tline"><span class="ts">22:53</span> 幾分鐘就能看懂全局</p>
+<p class="tline"><span class="ts">22:55</span> 我們直接把這個做法放回客戶提案裡看實際示範</p>
+<p class="tline"><span class="ts">22:58</span> 以前你月底可能只敢打開單一家客戶的檔案</p>
+<p class="tline"><span class="ts">23:02</span> 叫 AI 幫我把這封續約信寫得更有說服力一點</p>
+<p class="tline"><span class="ts">23:05</span> 現在大家看一下畫面上的大任務下法</p>
+<p class="tline"><span class="ts">23:08</span> 你直接叫 AI</p>
+<p class="tline"><span class="ts">23:09</span> 一次讀完過去一年全部 50 家成功續約跟流失客戶的歷史</p>
+<p class="tline"><span class="ts">23:13</span> 客戶提案 用量變化表跟客服紀錄</p>
+<p class="tline"><span class="ts">23:16</span> 交叉找出导致客户不續約的前三大報價盲點</p>
+<p class="tline"><span class="ts">23:19</span> 接著請他直接做成一套</p>
+<p class="tline"><span class="ts">23:21</span> 網頁版互動式的續約風險預警與方案診斷看板</p>
+<p class="tline"><span class="ts">23:24</span> 讓你點選任何一家即將到期的客户</p>
+<p class="tline"><span class="ts">23:27</span> 馬上就能看到流失風險跟建議方案</p>
+<p class="tline"><span class="ts">23:30</span> 而且在需要調整公司折扣急劇這種關鍵商業決策點</p>
+<p class="tline"><span class="ts">23:34</span> 列出三個方案</p>
+<p class="tline"><span class="ts">23:36</span> 優缺點停下來讓你拍板</p>
+<p class="tline"><span class="ts">23:38</span> 你看螢幕跑出來的結果</p>
+<p class="tline"><span class="ts">23:40</span> AI自動讀完50份歷史檔案</p>
+<p class="tline"><span class="ts">23:42</span> 跑出統計做出可點選篩選的互動看板</p>
+<p class="tline"><span class="ts">23:45</span> 並穩穩停在折扣決策點等你決定</p>
+<p class="tline"><span class="ts">23:48</span> 萬一某個大任務今天試完發現模型還只能做到60分</p>
+<p class="tline"><span class="ts">23:52</span> 也不用急著寫兩千行規則硬逼它</p>
+<p class="tline"><span class="ts">23:54</span> 先把題目存起來</p>
+<p class="tline"><span class="ts">23:55</span> 等過一兩個月新模型更新再丟一次</p>
+<p class="tline"><span class="ts">23:58</span> 很多時候就會直接過關了</p>
+<p class="tline"><span class="ts">24:00</span> 把這四個觀念都拆解完之後</p>
+<p class="tline"><span class="ts">24:02</span> 在你明天真的搬進公司電腦實戰之前</p>
+<p class="tline"><span class="ts">24:05</span> 有三個常在官方安全報告與實際操作裡的重要限制</p>
+<p class="tline"><span class="ts">24:09</span> 一定要先幫你踩住煞車講清楚</p>
+<p class="tline"><span class="ts">24:11</span> 這三條紅線的結論一樣先講在前面</p>
+<p class="tline"><span class="ts">24:14</span> 第一 自動全線模式不是百分之百零風險</p>
+<p class="tline"><span class="ts">24:18</span> 第二 一般上班族別急著關掉開工前的計畫確認</p>
+<p class="tline"><span class="ts">24:22</span> 第三 凡是對外發信</p>
+<p class="tline"><span class="ts">24:25</span> 付款或三檔這類撤不回來的不可逆動作</p>
+<p class="tline"><span class="ts">24:28</span> 絕對不能開全自動</p>
+<p class="tline"><span class="ts">24:29</span> 先來看第一條紅線</p>
+<p class="tline"><span class="ts">24:31</span> 為什麼Automode自動放行不能當成免死金牌</p>
+<p class="tline"><span class="ts">24:34</span> 直接來看Anthropic官方發布的安全對照實驗報告</p>
+<p class="tline"><span class="ts">24:38</span> 官方統計發現</p>
+<p class="tline"><span class="ts">24:39</span> 以前每次執行動作都跳確認視窗的時候</p>
+<p class="tline"><span class="ts">24:42</span> 使用者高達97%都是反射動作直接按同意</p>
+<p class="tline"><span class="ts">24:46</span> 在官方找來1053位專業測試人員做的盲測實驗裡</p>
+<p class="tline"><span class="ts">24:51</span> 研究團隊偷偷混入危險指令</p>
+<p class="tline"><span class="ts">24:53</span> 結果人類肉眼只攔下了將近1成4</p>
+<p class="tline"><span class="ts">24:56</span> 而且連點超過50次之後</p>
+<p class="tline"><span class="ts">24:58</span> 人類的攔截率直接跌到只剩5%</p>
+<p class="tline"><span class="ts">25:01</span> 相比之下</p>
+<p class="tline"><span class="ts">25:02</span> AutomotorPy第二個AI在背景審核成功</p>
+<p class="tline"><span class="ts">25:05</span> 擋下了89%的危險指令</p>
+<p class="tline"><span class="ts">25:07</span> 確實比點到麻木的人類安全的多</p>
+<p class="tline"><span class="ts">25:10</span> 但是請大家冷靜看一下這個數字的反面</p>
+<p class="tline"><span class="ts">25:12</span> 黨下89%代表在那場測試裡</p>
+<p class="tline"><span class="ts">25:15</span> 依然有大約11%的危險動作沒被擋住</p>
+<p class="tline"><span class="ts">25:18</span> 就算在後續的強化安全測試裡</p>
+<p class="tline"><span class="ts">25:20</span> 也還有7%的漏盤率</p>
+<p class="tline"><span class="ts">25:22</span> 連官方報告自己都明文提醒</p>
+<p class="tline"><span class="ts">25:24</span> 高風險動作還是必須人工審查</p>
+<p class="tline"><span class="ts">25:27</span> 更別說連Boris本人也在文章裡坦白承認</p>
+<p class="tline"><span class="ts">25:30</span> 今年3月他自己上線了一個小改動</p>
+<p class="tline"><span class="ts">25:33</span> 結果HiCloud出現長達兩個禮拜的失憶問題</p>
+<p class="tline"><span class="ts">25:36</span> 當時穿過了內部所有的人工檢查跟自動測試</p>
+<p class="tline"><span class="ts">25:40</span> 沒有任何一道關卡抓出來</p>
+<p class="tline"><span class="ts">25:41</span> 所以自動模式是很好的幫手</p>
+<p class="tline"><span class="ts">25:43</span> 但千萬別把它當成零失誤的保險箱</p>
+<p class="tline"><span class="ts">25:46</span> 再來看第二條紅線</p>
+<p class="tline"><span class="ts">25:47</span> 保留開工前的簡短計畫確認</p>
+<p class="tline"><span class="ts">25:50</span> 並且看清楚各方案的實際限制</p>
+<p class="tline"><span class="ts">26:08</span> 剛才你聽完原片應該印象很深刻</p>
+<p class="tline"><span class="ts">26:11</span> Boris自己已經很久沒開Plan mode的計畫模式了</p>
+<p class="tline"><span class="ts">26:14</span> 因為他覺得現在模型自己就會規劃</p>
+<p class="tline"><span class="ts">26:17</span> 但是剛才另一段畫面裡</p>
+<p class="tline"><span class="ts">26:19</span> 前Apple藝術總監 Duncan Rogoff</p>
+<p class="tline"><span class="ts">26:21</span> 點出了一個非常中肯的提醒</p>
+<p class="tline"><span class="ts">26:23</span> 計畫模式其實是給人類看的</p>
+<p class="tline"><span class="ts">26:25</span> 不是給AI看的</p>
+<p class="tline"><span class="ts">26:27</span> Anthropec官方報告裡的另一組數據</p>
+<p class="tline"><span class="ts">26:29</span> 也完全印證了這一點</p>
+<p class="tline"><span class="ts">26:31</span> 人類面對單部確認彈窗的時候</p>
+<p class="tline"><span class="ts">26:33</span> 只有3%會按拒絕</p>
+<p class="tline"><span class="ts">26:35</span> 可是只要AI先端出整體計畫書</p>
+<p class="tline"><span class="ts">26:38</span> 讓大家看過一遍</p>
+<p class="tline"><span class="ts">26:39</span> 人類抓出方向跑偏 退回修改的比例 高達將近四成</p>
+<p class="tline"><span class="ts">26:44</span> 所以面對跨多份檔案的大任務時</p>
+<p class="tline"><span class="ts">26:46</span> 開工前多花15秒 請AI先用三句話講清楚打算怎麼做</p>
+<p class="tline"><span class="ts">26:50</span> 確認方向沒歪再放手跑 依然是最省時間也最省額度的保護網</p>
+<p class="tline"><span class="ts">26:55</span> 同時也要老實交代一下方案限制</p>
+<p class="tline"><span class="ts">26:57</span> Boris示範的新版Projects跟雲端背景執行目前還在分批開放測試</p>
+<p class="tline"><span class="ts">27:02</span> 而且同時開多條雲端任務 消耗額度非常快</p>
+<p class="tline"><span class="ts">27:05</span> 至於企業通訊軟體裡的標記功能</p>
+<p class="tline"><span class="ts">27:08</span> 也只開放給團隊與企業方案</p>
+<p class="tline"><span class="ts">27:10</span> 好消息是</p>
+<p class="tline"><span class="ts">27:11</span> 今天這四個觀念完全不綁死企業方案</p>
+<p class="tline"><span class="ts">27:14</span> 你在本機一般的 AI agent 資料夾理</p>
+<p class="tline"><span class="ts">27:17</span> 不用多花一毛錢就能做出九成一樣的效果</p>
+<p class="tline"><span class="ts">27:20</span> 最後第三條紅線最關鍵</p>
+<p class="tline"><span class="ts">27:22</span> 死手可逆的動作</p>
+<p class="tline"><span class="ts">27:24</span> 放心讓 AI 跑</p>
+<p class="tline"><span class="ts">27:25</span> 不可逆的動作必須由人親手按</p>
+<p class="tline"><span class="ts">27:27</span> 你可以把它想像成家裡的自動洗碗機</p>
+<p class="tline"><span class="ts">27:30</span> 跟手機上的網路銀行轉帳</p>
+<p class="tline"><span class="ts">27:32</span> 洗碗機沒洗乾淨 頂多再沖一次</p>
+<p class="tline"><span class="ts">27:34</span> 當然可以關上門讓機器全自動跑完</p>
+<p class="tline"><span class="ts">27:37</span> 但是把錢轉出去的最後一步</p>
+<p class="tline"><span class="ts">27:39</span> 一定得留著驗證碼</p>
+<p class="tline"><span class="ts">27:40</span> 由你自己親手按確認</p>
+<p class="tline"><span class="ts">27:42</span> 就在幾天前</p>
+<p class="tline"><span class="ts">27:43</span> 我自己才剛經歷過一次非常驚險的意外</p>
+<p class="tline"><span class="ts">27:47</span> 當時我讓AI幫忙清理</p>
+<p class="tline"><span class="ts">27:48</span> 工作資料夾裡的暫存檔案</p>
+<p class="tline"><span class="ts">27:51</span> 結果它的清理條件判斷得太寬鬆</p>
+<p class="tline"><span class="ts">27:53</span> 一口氣把工作目錄裡面</p>
+<p class="tline"><span class="ts">27:55</span> 15個重要的救檔案</p>
+<p class="tline"><span class="ts">27:57</span> 連同兩支好幾GB的完整課程影片</p>
+<p class="tline"><span class="ts">28:00</span> 原檔直接刪掉了</p>
+<p class="tline"><span class="ts">28:01</span> 還好我平時有設雲端自動備份</p>
+<p class="tline"><span class="ts">28:03</span> 最後才把這15個檔案全部救回來</p>
+<p class="tline"><span class="ts">28:06</span> 有了那次親身教訓之後</p>
+<p class="tline"><span class="ts">28:08</span> 你會更明白安全紅線有多重要</p>
+<p class="tline"><span class="ts">28:11</span> 放回你的客戶提案跟所有公司工作都一樣</p>
+<p class="tline"><span class="ts">28:14</span> 讀取表格、算報價、做網頁、跑壓力測試</p>
+<p class="tline"><span class="ts">28:18</span> 這些隨時能重跑的可逆動作</p>
+<p class="tline"><span class="ts">28:21</span> 全都可以放心交給自動模式跟定期排程</p>
+<p class="tline"><span class="ts">28:24</span> 但是只要碰到直接寄信給外部客戶</p>
+<p class="tline"><span class="ts">28:27</span> 刷卡付款或改動正式報價單</p>
+<p class="tline"><span class="ts">28:30</span> 刪除公司共用正式檔案</p>
+<p class="tline"><span class="ts">28:32</span> 還有公開發布社群貼文</p>
+<p class="tline"><span class="ts">28:34</span> 這四類側步回來的不可逆動作</p>
+<p class="tline"><span class="ts">28:36</span> 一律禁止開權自動</p>
+<p class="tline"><span class="ts">28:37</span> 如果你把常用流程寫成了技能檔</p>
+<p class="tline"><span class="ts">28:40</span> 還可以加上Disable Model Invocation這個安全開關</p>
+<p class="tline"><span class="ts">28:43</span> 從系統設定上</p>
+<p class="tline"><span class="ts">28:44</span> 禁止AI自己主動觸發寄信或發布</p>
+<p class="tline"><span class="ts">28:47</span> 永遠規定它把成品停在信箱草稿下加上字兼報告</p>
+<p class="tline"><span class="ts">28:51</span> 最後那一下發送件一定要握在你自己手裡</p>
+<p class="tline"><span class="ts">28:54</span> 最後</p>
+<p class="tline"><span class="ts">28:55</span> 我們把今天整理出來的四個觀念快速收容起來</p>
+<p class="tline"><span class="ts">28:59</span> 方便大家明天馬上應用得到</p>
+<p class="tline"><span class="ts">29:01</span> 第一 分清楚公司規範的邊界</p>
+<p class="tline"><span class="ts">29:03</span> 每一部固定的傳送工作交給固定程式腳本</p>
+<p class="tline"><span class="ts">29:06</span> 公司底線跟具體的數字標準實施所著</p>
+<p class="tline"><span class="ts">29:09</span> 只把限制AI思考的中間死步驟刪掉放開</p>
+<p class="tline"><span class="ts">29:13</span> 第二 不要靠口頭問 AI有沒有錯替</p>
+<p class="tline"><span class="ts">29:16</span> 重複性的工作 裝上像黑客找漏洞</p>
+<p class="tline"><span class="ts">29:18</span> 與行李箱衰測一樣的極端壓力測試</p>
+<p class="tline"><span class="ts">29:21</span> 搭配固定驗算小腳本與實測截圖來把關</p>
+<p class="tline"><span class="ts">29:24</span> 第三 把越寫越肥的主規則檔受生成目錄地圖</p>
+<p class="tline"><span class="ts">29:29</span> 同一份事實只存唯一一個地方</p>
+<p class="tline"><span class="ts">29:31</span> 再把每週例行工作搬到背景排程自動跑完</p>
+<p class="tline"><span class="ts">29:34</span> 第四 借掉把任務切太歲的就習慣</p>
+<p class="tline"><span class="ts">29:38</span> 敢交辦整套大任務並用互動圖表掌握全局</p>
+<p class="tline"><span class="ts">29:42</span> 同時永遠守住對外發信</p>
+<p class="tline"><span class="ts">29:44</span> 付款與刪檔這條不可逆的人工確認紅線</p>
+<p class="tline"><span class="ts">29:47</span> 看完這支影片</p>
+<p class="tline"><span class="ts">29:49</span> 大家今晚完全不需要一次把所有工作流程大改一遍</p>
+<p class="tline"><span class="ts">29:53</span> 你可以先挑一件每個月固定重複的工作</p>
+<p class="tline"><span class="ts">29:56</span> 不管是做客戶提案</p>
+<p class="tline"><span class="ts">29:57</span> 整理月報 還是核對帳單</p>
+<p class="tline"><span class="ts">30:00</span> 今晚花15分鐘做三件小事</p>
+<p class="tline"><span class="ts">30:02</span> 把舊規則檔整理成簡短目錄地圖</p>
+<p class="tline"><span class="ts">30:05</span> 下次下指令</p>
+<p class="tline"><span class="ts">30:07</span> 鎖定三個具體的驗收標準</p>
+<p class="tline"><span class="ts">30:09</span> 再請AI幫這個資料夾</p>
+<p class="tline"><span class="ts">30:11</span> 建一份三步驟的壓力測試清單</p>
+<p class="tline"><span class="ts">30:13</span> 你馬上就能體會到差別</p>
+<p class="tline"><span class="ts">30:15</span> 今天參考到的Boris元鐵</p>
+<p class="tline"><span class="ts">30:17</span> 訪談與官方安全報告連結</p>
+<p class="tline"><span class="ts">30:19</span> 我都已經整理放在影片下方的說明欄</p>
+<p class="tline"><span class="ts">30:22</span> 有興趣的朋友可以直接點開核對</p>
+<p class="tline"><span class="ts">30:24</span> 最後也想在留言區問問大家</p>
+<p class="tline"><span class="ts">30:27</span> 在你的日常工作裡</p>
+<p class="tline"><span class="ts">30:28</span> 哪一類任務最需要固定嚴謹的底線</p>
+<p class="tline"><span class="ts">30:31</span> 哪一塊又最想先裝上自動壓力測試</p>
+<p class="tline"><span class="ts">30:34</span> 交給 AI 幫你跑</p>
+<p class="tline"><span class="ts">30:36</span> 歡迎在底下跟我分享</p>
+<p class="tline"><span class="ts">30:37</span> 如果這支影片對你有幫助</p>
+<p class="tline"><span class="ts">30:39</span> 記得幫我點個讚並訂閱頻道</p>
+<p class="tline"><span class="ts">30:41</span> 之後我們會繼續分享更多上班族</p>
+<p class="tline"><span class="ts">30:44</span> 真正應用得到的 AI Agent 施戰方法</p></div></section>
+<p class="tnote">旁白由本機語音模型（faster-whisper small）自動轉錄，可能有錯字或漏句；只作快速閱讀參考，重要內容請核對原片。</p></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2027-01-01 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
