@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOGO 變動畫 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2026-12-31</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap">
+<article class="skill">
+<div class="crumb"><a href="../skills/">← Skill 圖鑑</a> / 其他</div>
+<span class="kicker">其他 · nolangz</span>
+<h1>LOGO 變動畫</h1>
+<div class="meta"><span>skill：<code>pixel2motion</code></span><span>nolangz</span><span class="badge b-ok">建議保留</span></div>
+<div class="cover" aria-hidden="true"><svg viewBox="0 0 400 148" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="148" fill="#0f0f0e"/><path d="M-69 180 L120 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M-44 180 L145 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M-19 180 L170 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M6 180 L195 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M31 180 L220 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M56 180 L245 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M81 180 L270 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M106 180 L295 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M131 180 L320 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/><path d="M156 180 L345 -20" stroke="#a3a3a3" stroke-opacity=".45" stroke-width="1"/>
+<text x="384" y="26" text-anchor="end" font-family="Newsreader,Georgia,serif" font-size="20" font-style="italic" fill="#a3a3a3" fill-opacity=".75">他</text>
+</svg></div>
+<div class="pull"><p>你給它一張 LOGO 圖（PNG／JPG／截圖），它幫你勾成乾淨的 SVG，再製作一段有編排的動態開場（HTML 動畫或影片）。</p></div>
+<h2>可以做到什麼（具體例子）</h2><p>用它，你可以：想做 Ai7 標誌的動態片頭。；客戶／公司網站的 LOGO 進場動效。；做影片或簡報前的品牌開場。。</p>
+<h2>裡面有什麼</h2><p>| 部分 | 白話 |</p>
+<p>|---|---|</p>
+<p>| SKILL.md | 操作流程與規則 |</p>
+<p>| scripts/ | 21 個 Python 小工具（SVG 描圖、截圖比對、輸片） |</p>
+<p>| references/、docs/ | 做法說明、例子與成果畫面 |</p>
+<p>| assets/ | 示範用素材 |</p>
+<h2>賣點／厲害的地方</h2><ul>
+<li>MIT 免費；整個 repo 只 7.7MB。</li>
+<li>由「死圖」變成「會動的開場」一條龍。</li>
+<li>有品質驗證步驟（路徑檢查、動作連續性測量）。</li>
+<li>本機執行，不用把圖上傳到外國伺服器。</li>
+</ul>
+<h2>幾時會用到</h2><ul>
+<li>想做 Ai7 標誌的動態片頭。</li>
+<li>客戶／公司網站的 LOGO 進場動效。</li>
+<li>做影片或簡報前的品牌開場。</li>
+</ul>
+<h2>限制／不適用</h2><ul>
+<li>只適合 LOGO／商標這類簡潔圖形，不適合複雜插畫。</li>
+<li>要懂看幾個指令步驟（Hermes 可代做）。</li>
+<li>作者另有商業版宣傳；開源版功能已可用。</li>
+</ul>
+<h2>需要額外準備</h2><ul>
+<li>Python；另需要 Chrome 或 Playwright 做截圖（本機已有 Chrome／Node）。</li>
+<li>輸出影片要 ffmpeg（本機已有）。</li>
+</ul>
+<h2>對你目前的情況</h2><p>建議保留：可以幫 Ai7 做一個會動的牌子，用在網站首頁或影片片頭，免費、細、可控。</p>
+<h2>原文章節</h2><div class="sec-chips"><span>Deliverables</span><span>Phase 1 — PIXEL: Read the source, write the brief</span><span>Phase 2 — VECTOR: Fit minimal geometry, structured for motion</span><span>Phase 3 — MOTION: Choreograph with the 12 principles</span><span>Phase 4 — SOUND: Score the finished motion (only when asked)</span><span>Bundled Scripts</span><span>Acceptance Criteria</span><span>References</span><span>v2 changelog</span></div>
+<h2>想查看原文</h2><p style="color:var(--dim)"></p>
+<hr><a class="btn" href="../skills/">← 返回 Skill 圖鑑</a>
+</article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2026-12-31 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>

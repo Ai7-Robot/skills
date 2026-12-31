@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2D 遊戲角色與動作生成 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2026-12-31</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap">
+<article class="skill">
+<div class="crumb"><a href="../skills/">← Skill 圖鑑</a> / 其他</div>
+<span class="kicker">其他 · 0x0funky</span>
+<h1>2D 遊戲角色與動作生成</h1>
+<div class="meta"><span>skill：<code>generate2dsprite</code></span><span>0x0funky</span><span class="badge b-ok">建議保留</span></div>
+<div class="cover" aria-hidden="true"><svg viewBox="0 0 400 148" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="148" fill="#0f0f0e"/><circle cx="314" cy="30" r="98" fill="#a3a3a3" fill-opacity=".16"/><path d="M0 100 H400" stroke="#a3a3a3" stroke-opacity=".3" stroke-width="1"/><path d="M0 128 H400" stroke="#a3a3a3" stroke-opacity=".18" stroke-width="1"/>
+<text x="384" y="26" text-anchor="end" font-family="Newsreader,Georgia,serif" font-size="20" font-style="italic" fill="#a3a3a3" fill-opacity=".75">他</text>
+</svg></div>
+<div class="pull"><p>叫 AI 幫你做 2D 遊戲角色、怪物、道具、技能特效：先做一張主圖，再生成行走、攻擊等動作，輸出一格一格可放進遊戲引擎的圖。</p></div>
+<h2>可以做到什麼（具體例子）</h2><p>用它，你可以：想做一個小遊戲的主角與怪物。；想快速出一個遊戲 prototype 的圖。；想做像素風格的角色行走圖。。</p>
+<h2>裡面有什麼</h2><p>| 部分 | 白話 |</p>
+<p>|---|---|</p>
+<p>| SKILL.md | 幾時用、點樣一步一步做 |</p>
+<p>| scripts/ | 生成主圖、對齊、去背、拼動作圖的 Python 工具 |</p>
+<p>| references/ | 細節規則（朝向、像素風、可拆部件等） |</p>
+<p>| 同層 generate2dmedia/ | 共用：決定用邊個繪圖工具（已同時裝上，唔可以拆開） |</p>
+<h2>賣點／厲害的地方</h2><ul>
+<li>MIT 免費；純本機流程，唔會自動上傳。</li>
+<li>支援像素風與高清風，可做 8 方向、可拆部件。</li>
+<li>生成後有質檢與像素網格對齊，輸出可直接交 Godot 等引擎。</li>
+<li>你只要「講你想點」，代碼與去背由 AI 做。</li>
+</ul>
+<h2>幾時會用到</h2><ul>
+<li>想做一個小遊戲的主角與怪物。</li>
+<li>想快速出一個遊戲 prototype 的圖。</li>
+<li>想做像素風格的角色行走圖。</li>
+</ul>
+<h2>限制／不適用</h2><ul>
+<li>生成圖片要靠你已有的 AI 繪圖能力（例如 Codex／Grok CLI），或自備 API key（要付費）。</li>
+<li>學唔識生圖就只可以畫「程式碼風格」的簡單圖。</li>
+<li>185MB repo，已只裝兩個必要 skill。</li>
+</ul>
+<h2>需要額外準備</h2><ul>
+<li>Python（numpy、Pillow、scipy 會自動提醒安裝）。</li>
+<li>一個可用的繪圖工具／API；費用依供應商。</li>
+</ul>
+<h2>對你目前的情況</h2><p>建議保留（試用級）：你方向之一係遊戲／互動內容，這個 skill 正好配上已安裝的 Godot；先玩角色，不用錢。用 API 生圖前要你批准。</p>
+<h2>原文章節</h2><div class="sec-chips"><span>Use when</span><span>Do not use when</span><span>Capability check (once per session)</span><span>Art source</span><span>Master still (every character animation starts here)</span><span>Host notes</span><span>Commands</span><span>Plan the asset</span><span>Generate (image routes)</span><span>Pipeline</span><span>Acceptance</span><span>References</span></div>
+<h2>想查看原文</h2><p style="color:var(--dim)"></p>
+<hr><a class="btn" href="../skills/">← 返回 Skill 圖鑑</a>
+</article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2026-12-31 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
