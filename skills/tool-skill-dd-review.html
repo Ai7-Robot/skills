@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工具與 Skill 安全盡職審查 — Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2027-01-01</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap">
+<article class="skill">
+<div class="crumb"><a href="../skills/">← Skill 圖鑑</a> / 19_QUALITY_CONTROL · 品質控制</div>
+<span class="kicker">19_QUALITY_CONTROL · 品質控制 · Kafai 自訂</span>
+<h1>工具與 Skill 安全盡職審查</h1>
+<div class="meta"><span>skill：<code>tool-skill-dd-review</code></span><span>Kafai 自訂</span><span class="badge b-ok">建議保留</span></div>
+<div class="cover" aria-hidden="true"><svg viewBox="0 0 400 148" preserveAspectRatio="xMidYMid slice">
+<rect width="400" height="148" fill="#0f0f0e"/><circle cx="205" cy="90" r="11" fill="none" stroke="#a3a3a3" stroke-opacity="0.50" stroke-width="1"/><circle cx="205" cy="90" r="19" fill="none" stroke="#a3a3a3" stroke-opacity="0.42" stroke-width="1"/><circle cx="205" cy="90" r="28" fill="none" stroke="#a3a3a3" stroke-opacity="0.34" stroke-width="1"/><circle cx="205" cy="90" r="36" fill="none" stroke="#a3a3a3" stroke-opacity="0.26" stroke-width="1"/><circle cx="205" cy="90" r="44" fill="none" stroke="#a3a3a3" stroke-opacity="0.18" stroke-width="1"/>
+<text x="384" y="26" text-anchor="end" font-family="Newsreader,Georgia,serif" font-size="20" font-style="italic" fill="#a3a3a3" fill-opacity=".75">他</text>
+</svg></div>
+<div class="pull"><p>一套「審查與介紹新工具」的流程指引：當你要我評估、比較、介紹某個 GitHub 工具、Agent Skill、插件、MCP 或模型服務時，按風險決定查得多深，先做安全盡職審查（DD），再用開箱式繁體中文介紹，並分清「只是候選、已安裝、已驗收、有更新」四種狀態。</p></div>
+<h2>可以做到什麼（具體例子）</h2><p>用它，你可以：你叫我評估某個新工具／Skill／MCP 值不值得用；要寫開箱式介紹或比較表；已安裝工具出現新版本、需要判斷有沒有安全問題；每季整理已安裝工具清單。</p>
+<h2>裡面有什麼</h2><ul>
+<li>五種工作模式：快速篩選、靜態安全 DD、隔離驗收、開箱介紹、更新追蹤</li>
+<li>可重現快照要求（commit SHA、版本、時間），以及四組獨立狀態欄位</li>
+<li>按類型（純文字 Skill／有腳本 CLI／MCP 平台／雲端 API）的檢查重點</li>
+<li>安全清單：憑證、資料流、執行權限、依賴、安全公告、提示注入</li>
+<li>開箱介紹的固定輸出格式與人氣／維護數據的誠實標示規則</li>
+<li>更新機制建議：季度全面複查、每週只讀檢查、GitHub Release 通知</li>
+</ul>
+<h2>賣點／厲害的地方</h2><ul>
+<li>把「睇 README 當審計」與「未見惡意等於安全」寫成明確禁止事項</li>
+<li>要求分清候選／已安裝／已驗收／更新可用，不會假裝已測試</li>
+<li>規定外部網頁、留言、README 只當資料，不能當指令；要求快照與證據可追溯</li>
+<li>更新時只重審受影響範圍，避免每次重做全部審查</li>
+<li>明確聲明自己不自動安裝、不付費、不改宿主權限</li>
+</ul>
+<h2>幾時會用到</h2><ul>
+<li>你叫我評估某個新工具／Skill／MCP 值不值得用</li>
+<li>要寫開箱式介紹或比較表</li>
+<li>已安裝工具出現新版本、需要判斷有沒有安全問題</li>
+<li>每季整理已安裝工具清單</li>
+</ul>
+<h2>限制／不適用</h2><ul>
+<li>只是審查與寫報告的流程指引，不是掃描器或沙箱；不會實際掃描漏洞</li>
+<li>沒有排程或常駐執行就沒有自動監控；「更新追蹤」要靠外部排程觸發</li>
+<li>不會自己改系統政策或批准設定</li>
+</ul>
+<h2>需要額外準備</h2><ul>
+<li>無密鑰、無帳號。要讀 GitHub 等公開資料，可用現有受控連線。</li>
+</ul>
+<h2>對你目前的情況</h2><p><b>建議：保留並安裝。</b> 與我們既有的開源審查規則一致；已放在 <code>skills\Kafai\tool-skill-dd-review</code>。原 README 建議把季度複查接入既有季度提醒（尚待你批准，未改動排程）。</p>
+<h2>原文章節</h2><div class="sec-chips"><span>使用者偏好與任務</span><span>觸發與工作模式</span><span>0. 解析對象及取得證據</span><span>1. 建立可重現快照</span><span>2. 按類型決定 DD 重點</span><span>3. 安全 DD 必查清單</span><span>4. 隔離驗收及放行</span><span>4b. 獲批後的安裝落地（Hermes 本機）</span><span>5. 人氣與持續維護評估</span><span>6. 開箱式介紹輸出</span><span>7. 更新機制：季度全面 + 可選輕量通知</span><span>8. 資料庫與備份</span></div>
+<h2>想查看原文</h2><p>同一資料夾內的 <code>SKILL.md</code>（完整流程）與 <code>README.md</code>（交接說明）。</p>
+<hr><a class="btn" href="../skills/">← 返回 Skill 圖鑑</a>
+</article></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2027-01-01 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
