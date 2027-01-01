@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>設計擂台：三個設計 skill 同題對比｜Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5"><style>
+.arena-head{padding:34px 0 8px;border-bottom:1px solid var(--line)}
+.arena-head .kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.arena-head h1{font-family:'Newsreader','Noto Serif TC',serif;font-size:40px;margin:6px 0 10px;color:var(--tx)}
+.arena-head p{color:var(--tx2);max-width:780px;line-height:1.7;font-size:15.5px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 12px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--tx2);padding:8px 16px;border-radius:999px;font-size:13.5px;cursor:pointer}
+.tab.on{border-color:var(--accent);color:var(--accent);font-weight:700}
+.frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#111;height:640px}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.open{display:inline-block;margin:10px 0 26px;font-size:13.5px;color:var(--accent);font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;margin:16px 0 34px;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);color:var(--tx2)}
+th{color:var(--dim);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+td b{color:var(--tx)}
+.note{background:var(--card);border-left:3px solid var(--accent);padding:12px 16px;margin:16px 0 28px;font-size:14px;color:var(--tx2);line-height:1.7}
+</style>
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2027-01-01</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../guides/design-arena.html">設計擂台</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap"><section class="arena-head">
+<span class="kicker">Ai7 · 設計擂台</span>
+<h1>同一個題目，三種設計 skill，三種樣。</h1>
+<p>同一份課程文案（ONE EDUCATION「AI 行銷自動化實戰課」），分別依 <b>Hallmark</b>、<b>UI/UX Pro Max</b>、<b>Taste Skill</b> 三個設計 skill 的風格方向做出三個首頁；切換上方分頁直接比較。這是為比較而做的示範頁，不是任何課程的正式宣傳頁。</p>
+</section>
+
+<div class="tabs">
+<button class="tab on" data-k="hallmark">Hallmark · 編輯紙感</button>
+<button class="tab" data-k="uiux">UI/UX Pro Max · 深色玻璃</button>
+<button class="tab" data-k="taste">Taste Skill · 大字粗獷</button>
+</div>
+<div class="frame"><iframe id="fr" src="../demos/arena/hallmark.html" title="設計示範"></iframe></div>
+<a class="open" id="op" href="../demos/arena/hallmark.html" target="_blank" rel="noopener">開新視窗看全頁 ↗</a>
+
+<h2 style="font-family:'Newsreader','Noto Serif TC',serif;font-size:26px;color:var(--tx);margin:18px 0 4px">三種樣的分別</h2>
+<table>
+<tr><th>Skill</th><th>氣質</th><th>適合什麼網站</th><th>示範連結</th></tr>
+<tr><td><b>Hallmark</b></td><td>米白紙、襯線大標、號碼分段、留白多、無漸變無圓角</td><td>專業服務、課程、機構、想顯得有編輯質感的品牌</td><td><a href="../demos/arena/hallmark.html">看 demo</a></td></tr>
+<tr><td><b>UI/UX Pro Max</b></td><td>深色底、玻璃卡片、紫藍漸變、數據儀表板感</td><td>SaaS、App、科技課程、要「高級感」的產品頁</td><td><a href="../demos/arena/uiux.html">看 demo</a></td></tr>
+<tr><td><b>Taste Skill</b></td><td>超大字、粗黑線、撞色橙、跑馬燈、強烈態度</td><td>個人品牌、創意工作室、想搶眼的一頁 landing</td><td><a href="../demos/arena/taste.html">看 demo</a></td></tr>
+</table>
+
+<h2 style="font-family:'Newsreader','Noto Serif TC',serif;font-size:26px;color:var(--tx);margin:18px 0 4px">其他設計類 skill 及官方示範</h2>
+<table>
+<tr><th>Skill</th><th>是什麼</th><th>官方示範／出處</th></tr>
+<tr><td><b>UI/UX Pro Max</b>（已裝）</td><td>設計風格庫＋檢查指引</td><td><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener">GitHub</a></td></tr>
+<tr><td><b>Taste Skill</b>（已裝）</td><td>設計品味＋文案風格</td><td><a href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">GitHub</a></td></tr>
+<tr><td><b>Hallmark</b>（已裝）</td><td>反 AI 味設計守門員（50 主題）</td><td><a href="https://www.usehallmark.com" target="_blank" rel="noopener">usehallmark.com</a></td></tr>
+<tr><td><b>Scroll World</b>（已裝）</td><td>滾動飛入世界連續轉場</td><td><a href="https://github.com/oso95/scroll-world" target="_blank" rel="noopener">GitHub</a></td></tr>
+<tr><td><b>Frontend Slides</b>（已裝）</td><td>HTML 簡報／PPT 轉換</td><td><a href="https://www.youtube.com/watch?v=372Iksaz8b0" target="_blank" rel="noopener">YouTube 教學</a></td></tr>
+<tr><td><b>Diagram Design</b>（已裝）</td><td>54 種編輯風格圖表</td><td><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">GitHub</a></td></tr>
+<tr><td><b>Archify</b>（已裝）</td><td>架構圖</td><td><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">GitHub</a></td></tr>
+<tr><td><b>Jakub better-* 系列</b>（已裝）</td><td>介面檢查表（唔出風格，出修改建議）</td><td><a href="https://github.com/jakubkrehel/skills" target="_blank" rel="noopener">GitHub</a></td></tr>
+</table>
+
+<div class="note"><b>點揀？</b>想快：看上面三個 demo，揀一個你喜歡的氣質，再叫我們用該 skill 做正式網站。想對比：三個 demo 都係同一段文案，差別純粹係風格。「better-interface」等七個 skill 唔會出風格，佢哋係做完之後幫你挑毛病。</div>
+
+<script>
+const map={hallmark:'../demos/arena/hallmark.html',uiux:'../demos/arena/uiux.html',taste:'../demos/arena/taste.html'};
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ const u=map[b.dataset.k];document.getElementById('fr').src=u;document.getElementById('op').href=u;
+}));
+</script></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2027-01-01 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
