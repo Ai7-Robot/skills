@@ -1,0 +1,363 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>旁白：免費 GPT-6.3 Astra / Gemini 4 Neon API 接入 Codex、Claude（小何AI分享）｜Ai7 Skills</title>
+<meta name="description" content="Ai7 Skills：開源工具指南、生意場景與完整 skill 目錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=5"><style>
+.thero{padding:26px 0 8px;border-bottom:1px solid var(--line)}
+.thero .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.thero h1{font-family:'Newsreader','Noto Serif TC',serif;font-size:34px;line-height:1.25;margin:6px 0 8px;color:var(--tx)}
+.thero .vmeta{font-size:12px;color:var(--dim)}
+.tnav{margin:12px 0 0;font-size:13px}
+.tnav a{color:var(--accent);margin-right:14px}
+.tsec{margin:26px 0}
+.tsec h2{font-family:'Newsreader','Noto Serif TC',serif;font-size:22px;border-top:1px solid var(--line);padding-top:16px;color:var(--tx)}
+.tbody p.tline{font-size:14.5px;line-height:1.85;color:var(--tx2);margin:4px 0}
+.ts{color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums}
+.tnote{font-size:12px;color:var(--dim);margin:10px 0 0}
+</style>
+</head><body>
+<header class="site">
+<div class="wrap mast"><div class="date">Ai7 · 香港 · 2027-01-02</div>
+<a class="brand" href="../index.html">Ai7 Skills <small>SKILL 圖鑑</small></a></div>
+<nav class="wrap navbar"><a href="../skills/">Skill 圖鑑</a><a href="/videos.html">影片庫</a><a href="../guides/">工具指南</a><a href="../guides/design-arena.html">設計擂台</a><a href="../scenes/">生意場景</a><button class="tgbtn" onclick="tg()">深 / 淺</button></nav>
+</header>
+<main class="wrap"><section class="thero"><p class="kicker">AI7 · 影片旁白</p><h1>免費 GPT-6.3 Astra / Gemini 4 Neon API 接入 Codex、Claude（小何AI分享）</h1>
+<p class="vmeta">小何AI分享 · 2027-01-01 · 17:05</p>
+<p class="tnav"><a href="https://youtu.be/Zfyi2XBj04s" target="_blank" rel="noopener">看原片 ↗</a><a href="../videos.html">← 回影片庫</a></p></section>
+<section class="tsec" id="zh"><h2>中文翻譯</h2><div class="tbody"><p class="tline"><span class="ts">00:00</span> 所以这个GPT 6.3 Auschr的使用是完全没有问题的</p>
+<p class="tline"><span class="ts">00:03</span> 它目前是免费的无额度限制的</p>
+<p class="tline"><span class="ts">00:06</span> 说明这个免费的6.3 Auschr完全可以使用</p>
+<p class="tline"><span class="ts">00:09</span> 成功接入了Codex</p>
+<p class="tline"><span class="ts">00:10</span> GPT 6.3 Auschr在Cloud Code里使用也是正常的</p>
+<p class="tline"><span class="ts">00:14</span> 没有任何问题</p>
+<p class="tline"><span class="ts">00:16</span> 各位小伙伴大家好</p>
+<p class="tline"><span class="ts">00:19</span> 这里是小河AI分享</p>
+<p class="tline"><span class="ts">00:21</span> 如果你还没订阅我的频道</p>
+<p class="tline"><span class="ts">00:23</span> 可以订阅一下</p>
+<p class="tline"><span class="ts">00:24</span> 我里面分享免费的AI工具</p>
+<p class="tline"><span class="ts">00:26</span> 零基础学AI</p>
+<p class="tline"><span class="ts">00:28</span> 以及免费的API</p>
+<p class="tline"><span class="ts">00:29</span> 上一期我们分享的TradGPT 6.3 AusTRA</p>
+<p class="tline"><span class="ts">00:33</span> 有小伙伴说最近不能用了</p>
+<p class="tline"><span class="ts">00:35</span> 我上去也看了一下</p>
+<p class="tline"><span class="ts">00:37</span> 发现之前接入DeepSigHarness的确实不能用了</p>
+<p class="tline"><span class="ts">00:40</span> 我去官网也核实了一下</p>
+<p class="tline"><span class="ts">00:42</span> 发现它目前的规则发生了改变</p>
+<p class="tline"><span class="ts">00:44</span> 但是API依旧可以使用</p>
+<p class="tline"><span class="ts">00:46</span> 而且它还增加了一个新的模型</p>
+<p class="tline"><span class="ts">00:49</span> Zemines系列</p>
+<p class="tline"><span class="ts">00:50</span> 今天我们就分享一下</p>
+<p class="tline"><span class="ts">00:52</span> 如何使用这两个免费的顶级模型</p>
+<p class="tline"><span class="ts">00:54</span> 首先来到我的博客</p>
+<p class="tline"><span class="ts">00:57</span> 来到我的博客之后往下拉</p>
+<p class="tline"><span class="ts">01:00</span> 在这里我们可以看一下</p>
+<p class="tline"><span class="ts">01:02</span> 目前它支持两款免费模型</p>
+<p class="tline"><span class="ts">01:04</span> 一个GPT 6.3系列</p>
+<p class="tline"><span class="ts">01:06</span> 把原先的GPT 6.2给去了</p>
+<p class="tline"><span class="ts">01:09</span> 新增加了一个Gemini 4系列</p>
+<p class="tline"><span class="ts">01:11</span> 第二个问题就是</p>
+<p class="tline"><span class="ts">01:13</span> 如果你的IP是国内出口</p>
+<p class="tline"><span class="ts">01:14</span> 可能会出现403</p>
+<p class="tline"><span class="ts">01:16</span> 所以需要更换一下你的节点</p>
+<p class="tline"><span class="ts">01:18</span> 第三个再给大家提醒一下</p>
+<p class="tline"><span class="ts">01:21</span> 因为它这个属于开发者计划</p>
+<p class="tline"><span class="ts">01:23</span> 会拿你的数据去进行训练</p>
+<p class="tline"><span class="ts">01:25</span> 别把自己的密钥公司的客户资料和一些隐私的数据拿去测试</p>
+<p class="tline"><span class="ts">01:30</span> 另外一个它这里的通道属于纯文本</p>
+<p class="tline"><span class="ts">01:33</span> 如果你给的贴截图或者挂附件很容易触发400爆错</p>
+<p class="tline"><span class="ts">01:38</span> 接着我们往下看</p>
+<p class="tline"><span class="ts">01:40</span> 这是我们需要提前准备的一些工具</p>
+<p class="tline"><span class="ts">01:43</span> 首先我们要下载一个CCSwitch</p>
+<p class="tline"><span class="ts">01:46</span> 这个工具是把我们的API接入Codex和Cloud Code</p>
+<p class="tline"><span class="ts">01:50</span> 如果你不使用这两个客户端的话可以不用下载</p>
+<p class="tline"><span class="ts">01:53</span> 下载的话我们打开它的官网</p>
+<p class="tline"><span class="ts">01:56</span> 来到官网之后往下拉</p>
+<p class="tline"><span class="ts">02:01</span> 在这里点击免费下载</p>
+<p class="tline"><span class="ts">02:03</span> 它会自动识别你的操作系统</p>
+<p class="tline"><span class="ts">02:08</span> 我们这里是Windows的</p>
+<p class="tline"><span class="ts">02:10</span> 就下载Windows版本</p>
+<p class="tline"><span class="ts">02:11</span> 点击下载</p>
+<p class="tline"><span class="ts">02:14</span> 下载完成我们双击安装</p>
+<p class="tline"><span class="ts">02:20</span> 弹出这个提示框</p>
+<p class="tline"><span class="ts">02:21</span> 点击更多</p>
+<p class="tline"><span class="ts">02:22</span> 仍然运行</p>
+<p class="tline"><span class="ts">02:26</span> 安装完成我们点击Finish</p>
+<p class="tline"><span class="ts">02:28</span> 它就会启动客户端</p>
+<p class="tline"><span class="ts">02:31</span> 然后它会识别我们</p>
+<p class="tline"><span class="ts">02:33</span> 已经安装到这几个客户端</p>
+<p class="tline"><span class="ts">02:35</span> 现在我们先不管它</p>
+<p class="tline"><span class="ts">02:38</span> 接下来我们返回博客</p>
+<p class="tline"><span class="ts">02:42</span> 然后下载这个OpenCode</p>
+<p class="tline"><span class="ts">02:52</span> 来到这个页面之后</p>
+<p class="tline"><span class="ts">02:53</span> 根据你的操作系统进行下载</p>
+<p class="tline"><span class="ts">02:56</span> 这个是桌面UI客户端</p>
+<p class="tline"><span class="ts">02:58</span> 我们下载桌面板</p>
+<p class="tline"><span class="ts">03:00</span> 你可以根据你不同的操作系统进行选择</p>
+<p class="tline"><span class="ts">03:03</span> 你像我的是Windows</p>
+<p class="tline"><span class="ts">03:04</span> 直接就下载Windows版本</p>
+<p class="tline"><span class="ts">03:06</span> 然后我们安装</p>
+<p class="tline"><span class="ts">03:13</span> 弹出这个提示框</p>
+<p class="tline"><span class="ts">03:15</span> 直接点击安装</p>
+<p class="tline"><span class="ts">03:16</span> 它会自动完成安装</p>
+<p class="tline"><span class="ts">03:18</span> 默认安装位置是C盘</p>
+<p class="tline"><span class="ts">03:20</span> 它下面写的有</p>
+<p class="tline"><span class="ts">03:21</span> 好 现在已经完成安装</p>
+<p class="tline"><span class="ts">03:25</span> 点击完成</p>
+<p class="tline"><span class="ts">03:26</span> 安装完成之后打开客户端</p>
+<p class="tline"><span class="ts">03:29</span> 我们看一下这个模型</p>
+<p class="tline"><span class="ts">03:32</span> 目前这是它里面带的免费模型</p>
+<p class="tline"><span class="ts">03:35</span> 包括HY4.1 Flash</p>
+<p class="tline"><span class="ts">03:37</span> DeepSake V4.1 Flash</p>
+<p class="tline"><span class="ts">03:39</span> 它这里是没有添加自定义API的</p>
+<p class="tline"><span class="ts">03:42</span> 只能通过修改配置文件</p>
+<p class="tline"><span class="ts">03:44</span> 接下来我们来到博客</p>
+<p class="tline"><span class="ts">03:46</span> 来到博客拉到下面这里</p>
+<p class="tline"><span class="ts">03:48</span> 如何接入6.3OS</p>
+<p class="tline"><span class="ts">03:50</span> 先复制这个命令</p>
+<p class="tline"><span class="ts">03:52</span> Windows电脑上我们打开中端管理员</p>
+<p class="tline"><span class="ts">04:01</span> 输入命令</p>
+<p class="tline"><span class="ts">04:04</span> 然后按回车</p>
+<p class="tline"><span class="ts">04:07</span> 这时候它会打开它的配置文件</p>
+<p class="tline"><span class="ts">04:09</span> 这个配置文件默认是空白的</p>
+<p class="tline"><span class="ts">04:12</span> 我们来到博客</p>
+<p class="tline"><span class="ts">04:14</span> 复制下面这个</p>
+<p class="tline"><span class="ts">04:17</span> 康柴飞粘贴</p>
+<p class="tline"><span class="ts">04:21</span> 接下来把这里替换成你的API-K即可</p>
+<p class="tline"><span class="ts">04:24</span> 我们来到它的官网</p>
+<p class="tline"><span class="ts">04:26</span> 进入官网,这是我之前的使用记录,通过地圖seq harness</p>
+<p class="tline"><span class="ts">04:31</span> 我们点击API-K</p>
+<p class="tline"><span class="ts">04:34</span> 我把之前的API-K都删除了</p>
+<p class="tline"><span class="ts">04:37</span> 在这里点击创建</p>
+<p class="tline"><span class="ts">04:40</span> 第一个,我们都选择OpenAI这个,它包含的是6.3A</p>
+<p class="tline"><span class="ts">04:44</span> 分组的话选择OpenAI</p>
+<p class="tline"><span class="ts">04:49</span> 上面起个名字,比如我起个OpenCode</p>
+<p class="tline"><span class="ts">04:53</span> 然后点击创建,现在已经创建完成</p>
+<p class="tline"><span class="ts">05:03</span> 它显示目前支持的客户端</p>
+<p class="tline"><span class="ts">05:05</span> CodeS 包括Cloud Code 还有Open Code 都是支持的</p>
+<p class="tline"><span class="ts">05:11</span> 我们直接关闭</p>
+<p class="tline"><span class="ts">05:13</span> 关闭之后我们点击这个复制</p>
+<p class="tline"><span class="ts">05:15</span> 返回这个文档进行粘贴</p>
+<p class="tline"><span class="ts">05:20</span> 粘贴成功之后按Ctrl-S 保存</p>
+<p class="tline"><span class="ts">05:23</span> 然后我们关闭</p>
+<p class="tline"><span class="ts">05:29</span> 接着我们返回Open Code</p>
+<p class="tline"><span class="ts">05:32</span> 点击一下可以看到6.3 Ausch 已经出来了</p>
+<p class="tline"><span class="ts">05:36</span> 接下来我们测试一下到底能用不能</p>
+<p class="tline"><span class="ts">05:42</span> 我们新建一个项目</p>
+<p class="tline"><span class="ts">05:44</span> 选择一个项目文件夹</p>
+<p class="tline"><span class="ts">05:49</span> 我给它发送这个提示词</p>
+<p class="tline"><span class="ts">05:54</span> 发送完提示词它这里显示地区不可使用</p>
+<p class="tline"><span class="ts">05:58</span> 我们开TON模式</p>
+<p class="tline"><span class="ts">06:00</span> 现在设置成TON模式</p>
+<p class="tline"><span class="ts">06:11</span> 我们再返回客户端</p>
+<p class="tline"><span class="ts">06:13</span> 重新发送</p>
+<p class="tline"><span class="ts">06:23</span> 这次它可以正常使用</p>
+<p class="tline"><span class="ts">06:25</span> 没有再爆错</p>
+<p class="tline"><span class="ts">06:26</span> 好,现在它已经跑完了任务</p>
+<p class="tline"><span class="ts">06:35</span> 中间还自动打开了内置浏览器</p>
+<p class="tline"><span class="ts">06:37</span> 我们测试一下</p>
+<p class="tline"><span class="ts">06:39</span> 是可以使用的</p>
+<p class="tline"><span class="ts">06:43</span> 所以这个GPT 6.3 Outstrior的使用是完全没有问题的</p>
+<p class="tline"><span class="ts">06:47</span> 它目前是免费的无额度限制的</p>
+<p class="tline"><span class="ts">06:49</span> 接下来我们去看一下</p>
+<p class="tline"><span class="ts">06:51</span> 如何接入Codex和Cloud</p>
+<p class="tline"><span class="ts">06:53</span> 我们首先回到博客</p>
+<p class="tline"><span class="ts">06:55</span> 回到博客之后我们想上拉</p>
+<p class="tline"><span class="ts">06:58</span> 我们先下载Codex和Cloud Code的客户端</p>
+<p class="tline"><span class="ts">07:03</span> Codex是在微软应用商店进行下载</p>
+<p class="tline"><span class="ts">07:07</span> 点击下载</p>
+<p class="tline"><span class="ts">07:10</span> 它会进行安装</p>
+<p class="tline"><span class="ts">07:15</span> 我们去把Cloud也下了</p>
+<p class="tline"><span class="ts">07:17</span> 好,Cloud扣到下载完了</p>
+<p class="tline"><span class="ts">07:30</span> 好,Cloud扣到下载完了</p>
+<p class="tline"><span class="ts">07:33</span> 我们先关闭</p>
+<p class="tline"><span class="ts">07:35</span> 等这个拆的GPT下载完成</p>
+<p class="tline"><span class="ts">07:38</span> 拆的GPT已经安装完成了</p>
+<p class="tline"><span class="ts">07:49</span> 我们先退出一下这个CCSwitch</p>
+<p class="tline"><span class="ts">07:51</span> 然后再重新启动</p>
+<p class="tline"><span class="ts">07:56</span> 重新启动之后</p>
+<p class="tline"><span class="ts">08:03</span> 我们发现它左侧没有识别出来客户端</p>
+<p class="tline"><span class="ts">08:06</span> 我们需要把Codex和Cloud添加进来</p>
+<p class="tline"><span class="ts">08:08</span> 点击这个应用</p>
+<p class="tline"><span class="ts">08:10</span> 在这里我们先把第一个Cloud的桌面版识别出来了</p>
+<p class="tline"><span class="ts">08:14</span> 点击启用</p>
+<p class="tline"><span class="ts">08:17</span> 这样它就出来了</p>
+<p class="tline"><span class="ts">08:19</span> 我们先把不用的这个Deepsec给它隐藏了</p>
+<p class="tline"><span class="ts">08:23</span> 把谷歌的Anti Gravity也隐藏了</p>
+<p class="tline"><span class="ts">08:27</span> 还有Walkerbody</p>
+<p class="tline"><span class="ts">08:31</span> 把这个OpenCode暂时也隐藏了</p>
+<p class="tline"><span class="ts">08:36</span> 接下来是这个Codex</p>
+<p class="tline"><span class="ts">08:38</span> 我们在下面找到Codex</p>
+<p class="tline"><span class="ts">08:41</span> 只用点击启用</p>
+<p class="tline"><span class="ts">08:43</span> 不需要安装</p>
+<p class="tline"><span class="ts">08:45</span> 接下来我们先点击Codex,点击添加供应商</p>
+<p class="tline"><span class="ts">08:49</span> 在这里选择自定义</p>
+<p class="tline"><span class="ts">08:51</span> 名字这个地方我们随便填</p>
+<p class="tline"><span class="ts">08:53</span> 方便你自己识别就行</p>
+<p class="tline"><span class="ts">08:58</span> 接下来需要填API-K</p>
+<p class="tline"><span class="ts">09:01</span> 我们来到它的官网</p>
+<p class="tline"><span class="ts">09:03</span> 复制一下我们这个API-K</p>
+<p class="tline"><span class="ts">09:05</span> 返回粘贴</p>
+<p class="tline"><span class="ts">09:07</span> API地址可以来到博客</p>
+<p class="tline"><span class="ts">09:11</span> 找到Codex接住教程</p>
+<p class="tline"><span class="ts">09:13</span> 复制这个地址</p>
+<p class="tline"><span class="ts">09:15</span> 然后粘贴</p>
+<p class="tline"><span class="ts">09:21</span> 填写完API地址之后</p>
+<p class="tline"><span class="ts">09:25</span> 然后是模型列表我们点击获取</p>
+<p class="tline"><span class="ts">09:29</span> 可以获取到GPT6.3</p>
+<p class="tline"><span class="ts">09:31</span> 现在模型加载出来了</p>
+<p class="tline"><span class="ts">09:33</span> 接着我们往下拉</p>
+<p class="tline"><span class="ts">09:35</span> 自动审批这里</p>
+<p class="tline"><span class="ts">09:38</span> 我们切换成6.3</p>
+<p class="tline"><span class="ts">09:40</span> 接下来我们拉到最底部这个板块</p>
+<p class="tline"><span class="ts">09:42</span> 然后在第三行这里我们按下回车</p>
+<p class="tline"><span class="ts">09:45</span> 给它添加一行这个命令</p>
+<p class="tline"><span class="ts">09:47</span> 我也会放到博客里面</p>
+<p class="tline"><span class="ts">09:49</span> 添加完成之后点击下边的保存</p>
+<p class="tline"><span class="ts">09:51</span> 现在已经保存成功</p>
+<p class="tline"><span class="ts">09:56</span> 保存成功之后把模型切换到这个模型</p>
+<p class="tline"><span class="ts">09:59</span> 当前选中的要是我们刚添加的</p>
+<p class="tline"><span class="ts">10:02</span> 接下来我们启动客户端测试一下</p>
+<p class="tline"><span class="ts">10:10</span> 现在我们已经成功进入</p>
+<p class="tline"><span class="ts">10:12</span> 模型这里也显示是6.3A</p>
+<p class="tline"><span class="ts">10:15</span> 然后项目的话我们选择还是上一个OpenCode同一个项目</p>
+<p class="tline"><span class="ts">10:27</span> 现在项目创建完了</p>
+<p class="tline"><span class="ts">10:28</span> 接着我们发测试命令</p>
+<p class="tline"><span class="ts">10:30</span> Codex可以正常使用是没有问题的</p>
+<p class="tline"><span class="ts">10:37</span> 好 现在任务已经跑完了</p>
+<p class="tline"><span class="ts">10:41</span> 说明这个免费的6.3奥斯传完全可以使用</p>
+<p class="tline"><span class="ts">10:44</span> 成功接入了code.s</p>
+<p class="tline"><span class="ts">10:46</span> 接下来我们去接入cloud code</p>
+<p class="tline"><span class="ts">10:48</span> 先把它关闭</p>
+<p class="tline"><span class="ts">10:50</span> 打开cc switch</p>
+<p class="tline"><span class="ts">10:52</span> 点cloud code</p>
+<p class="tline"><span class="ts">10:54</span> 进入cloud设置页面之后</p>
+<p class="tline"><span class="ts">10:56</span> 我们点击上面添加供应商</p>
+<p class="tline"><span class="ts">10:58</span> 还是选择自定义</p>
+<p class="tline"><span class="ts">11:00</span> 在这里先填写名字</p>
+<p class="tline"><span class="ts">11:02</span> 名字填写完成</p>
+<p class="tline"><span class="ts">11:08</span> 我们去复制API-K</p>
+<p class="tline"><span class="ts">11:10</span> 现在复制成功</p>
+<p class="tline"><span class="ts">11:15</span> 粘贴API-K</p>
+<p class="tline"><span class="ts">11:20</span> API地址填写完成之后</p>
+<p class="tline"><span class="ts">11:22</span> 我们往下拉接入方式这里</p>
+<p class="tline"><span class="ts">11:24</span> 我们要改成模型硬射</p>
+<p class="tline"><span class="ts">11:26</span> 在这里我们切换成OpenAI选择第三个</p>
+<p class="tline"><span class="ts">11:32</span> 思考程度选择自动保持不变</p>
+<p class="tline"><span class="ts">11:35</span> 模型硬射这里</p>
+<p class="tline"><span class="ts">11:37</span> 我们通过下拉箭头选择</p>
+<p class="tline"><span class="ts">11:39</span> 全部选择完成之后点击保存</p>
+<p class="tline"><span class="ts">11:46</span> 好,现在已经保存成功</p>
+<p class="tline"><span class="ts">11:48</span> 这个就是我们新添加进来的</p>
+<p class="tline"><span class="ts">11:50</span> 然后点击这个启动按钮</p>
+<p class="tline"><span class="ts">11:53</span> 开始使用</p>
+<p class="tline"><span class="ts">11:56</span> 重新启用</p>
+<p class="tline"><span class="ts">11:58</span> 现在已经成功进入</p>
+<p class="tline"><span class="ts">12:08</span> 可以看到我们添加的模型已经进来了</p>
+<p class="tline"><span class="ts">12:11</span> 四个硬射都在里面</p>
+<p class="tline"><span class="ts">12:12</span> 这里我们选择一个文件</p>
+<p class="tline"><span class="ts">12:17</span> 我们还是使用同一个项目</p>
+<p class="tline"><span class="ts">12:23</span> 接下来我们发送提示词</p>
+<p class="tline"><span class="ts">12:25</span> 进行测试一下</p>
+<p class="tline"><span class="ts">12:26</span> 很快它就跑完了</p>
+<p class="tline"><span class="ts">12:37</span> GPT 6.3 Ausstrah在Cloud Code里</p>
+<p class="tline"><span class="ts">12:40</span> 使用也是正常的</p>
+<p class="tline"><span class="ts">12:41</span> 没有任何问题</p>
+<p class="tline"><span class="ts">12:43</span> 接下来我们再给它补一段体识词</p>
+<p class="tline"><span class="ts">12:50</span> 测试下来反应速度还是可以的</p>
+<p class="tline"><span class="ts">12:52</span> 好,接下来我们返回博客</p>
+<p class="tline"><span class="ts">12:59</span> 返回博客之后拉到下面这里</p>
+<p class="tline"><span class="ts">13:02</span> 这里有一个关键就是它的自动对话交接功能</p>
+<p class="tline"><span class="ts">13:06</span> 因为如果你不设置这个</p>
+<p class="tline"><span class="ts">13:08</span> 打到7、80轮对话的时候</p>
+<p class="tline"><span class="ts">13:10</span> 你需要新开绘画</p>
+<p class="tline"><span class="ts">13:12</span> 否则它会进行爆错</p>
+<p class="tline"><span class="ts">13:14</span> 而且新开绘画之后它不会记住上下文</p>
+<p class="tline"><span class="ts">13:17</span> 你要花费半天时间给它重新讲解</p>
+<p class="tline"><span class="ts">13:19</span> 非常麻烦</p>
+<p class="tline"><span class="ts">13:20</span> 设置这个全局规则之后</p>
+<p class="tline"><span class="ts">13:22</span> 它会在快到七八十轮的时候提示你新开对话</p>
+<p class="tline"><span class="ts">13:26</span> 然后把上下文的内容写入到本地说明文件</p>
+<p class="tline"><span class="ts">13:29</span> 这样新开绘画之后就会自动的看到上下文</p>
+<p class="tline"><span class="ts">13:32</span> 不需要你在花费半天进行解释</p>
+<p class="tline"><span class="ts">13:34</span> 设置的教程就是对应不同的客户端</p>
+<p class="tline"><span class="ts">13:37</span> 复制对应的命令</p>
+<p class="tline"><span class="ts">13:38</span> 点击复制</p>
+<p class="tline"><span class="ts">13:41</span> 然后打开中端管理员</p>
+<p class="tline"><span class="ts">13:42</span> 打开之后还是输入命令</p>
+<p class="tline"><span class="ts">13:50</span> 回车</p>
+<p class="tline"><span class="ts">13:51</span> 它会跳出这个全局配置文件</p>
+<p class="tline"><span class="ts">13:53</span> 然后我们回到这个官网</p>
+<p class="tline"><span class="ts">13:57</span> 找到这个全自动交接</p>
+<p class="tline"><span class="ts">14:01</span> 拉到下面</p>
+<p class="tline"><span class="ts">14:03</span> 可以一键复制</p>
+<p class="tline"><span class="ts">14:05</span> 复制里面的提示词</p>
+<p class="tline"><span class="ts">14:07</span> 点击一键复制</p>
+<p class="tline"><span class="ts">14:09</span> 然后康超飞粘贴</p>
+<p class="tline"><span class="ts">14:12</span> 进行保存即可</p>
+<p class="tline"><span class="ts">14:13</span> 好 接下来我们看第二个模型</p>
+<p class="tline"><span class="ts">14:15</span> 这面的4系列</p>
+<p class="tline"><span class="ts">14:17</span> 首先来到APM药</p>
+<p class="tline"><span class="ts">14:19</span> 点击新键</p>
+<p class="tline"><span class="ts">14:21</span> 上面随便写个名字</p>
+<p class="tline"><span class="ts">14:28</span> 选择其他</p>
+<p class="tline"><span class="ts">14:29</span> 这里选择分组</p>
+<p class="tline"><span class="ts">14:31</span> 剩下的不用填写</p>
+<p class="tline"><span class="ts">14:35</span> 点击保存</p>
+<p class="tline"><span class="ts">14:37</span> 保存成功之后会来到这个页面</p>
+<p class="tline"><span class="ts">14:41</span> 它目前提示只支持OpenCode</p>
+<p class="tline"><span class="ts">14:44</span> 所以我们需要在OpenCode里面进行一个设置</p>
+<p class="tline"><span class="ts">14:47</span> 前面我们已经在OpenCode里面</p>
+<p class="tline"><span class="ts">14:50</span> 加入了GPT 6.3</p>
+<p class="tline"><span class="ts">14:52</span> 如果你只使用Zenbite模型</p>
+<p class="tline"><span class="ts">14:54</span> 直接点击复制按钮</p>
+<p class="tline"><span class="ts">14:56</span> 复制完成之后去替换配置文件即可</p>
+<p class="tline"><span class="ts">14:59</span> 如果你想把这个模型追加上去</p>
+<p class="tline"><span class="ts">15:01</span> 再加上去,让两个模型同时保留</p>
+<p class="tline"><span class="ts">15:04</span> 那你来到我的博客</p>
+<p class="tline"><span class="ts">15:06</span> 来到博客之后,我们想上拉</p>
+<p class="tline"><span class="ts">15:09</span> 先找到打开它配置文件的命令</p>
+<p class="tline"><span class="ts">15:12</span> 复制这个命令</p>
+<p class="tline"><span class="ts">15:14</span> 然后打开中端管理员</p>
+<p class="tline"><span class="ts">15:28</span> 打开配置之后,我们再返回博客</p>
+<p class="tline"><span class="ts">15:30</span> 来到第五步这里</p>
+<p class="tline"><span class="ts">15:35</span> 我们直接复制这个命令</p>
+<p class="tline"><span class="ts">15:38</span> 这个新命令可以同时保留两个模型</p>
+<p class="tline"><span class="ts">15:41</span> 删除原来的Country V粘贴</p>
+<p class="tline"><span class="ts">15:48</span> 这里有两个地方需要填API</p>
+<p class="tline"><span class="ts">15:51</span> 然后把上面这个API K换成OpenAI的</p>
+<p class="tline"><span class="ts">15:55</span> 下面这个换成谷歌粘麦带的</p>
+<p class="tline"><span class="ts">15:58</span> 只需要返回网站</p>
+<p class="tline"><span class="ts">16:00</span> 复制这两个API</p>
+<p class="tline"><span class="ts">16:02</span> 粘贴过去进行保存即可</p>
+<p class="tline"><span class="ts">16:04</span> 两个全部粘贴完毕</p>
+<p class="tline"><span class="ts">16:06</span> 我们点击保存</p>
+<p class="tline"><span class="ts">16:10</span> 然后关闭</p>
+<p class="tline"><span class="ts">16:11</span> 重新打开OpenCode客户端</p>
+<p class="tline"><span class="ts">16:16</span> 然后点开模型列表</p>
+<p class="tline"><span class="ts">16:18</span> 在这里可以看到我们添加的粘麦带4模型就出来了</p>
+<p class="tline"><span class="ts">16:22</span> 我们继续测试一下看它能否使用</p>
+<p class="tline"><span class="ts">16:25</span> 在这里我们还使用之前这个项目</p>
+<p class="tline"><span class="ts">16:28</span> 新开个对话</p>
+<p class="tline"><span class="ts">16:30</span> 模型就使用我们刚添加的这个模型</p>
+<p class="tline"><span class="ts">16:33</span> 思考这里一定要选择HIGH</p>
+<p class="tline"><span class="ts">16:35</span> 如果你选择中等或低可能会爆错</p>
+<p class="tline"><span class="ts">16:37</span> 输入提示词</p>
+<p class="tline"><span class="ts">16:40</span> 点击发送</p>
+<p class="tline"><span class="ts">16:44</span> 战面的4我试了几次</p>
+<p class="tline"><span class="ts">16:46</span> 经常遇到这个情况</p>
+<p class="tline"><span class="ts">16:47</span> 比较繁忙</p>
+<p class="tline"><span class="ts">16:48</span> 目前这个模型还是不太稳定</p>
+<p class="tline"><span class="ts">16:51</span> 所以就先推荐大家使用这个GPT6.3 Ausstrah</p>
+<p class="tline"><span class="ts">16:54</span> 这就是本期视频的主要分享</p>
+<p class="tline"><span class="ts">16:57</span> 如果你喜欢我的视频</p>
+<p class="tline"><span class="ts">16:59</span> 麻烦点赞支持一下</p>
+<p class="tline"><span class="ts">17:01</span> 订阅下我的频道</p>
+<p class="tline"><span class="ts">17:02</span> 谢谢</p>
+<p class="tline"><span class="ts">17:03</span> 我们下期再见</p></div></section>
+<p class="tnote">旁白由本機語音模型（faster-whisper small）自動轉錄，可能有錯字或漏句；只作快速閱讀參考，重要內容請核對原片。</p></main>
+<footer><div class="wrap"><b style="color:var(--tx)">Ai7 Skills</b> — 開箱式 Skill 圖鑑。由本機 skill 的中文說明自動生成，只供介紹，不構成安全或商用授權保證。<br>最後更新：2027-01-02 · <a href="https://github.com/Ai7-Robot/skills">原始碼</a></div></footer>
+<script>function tg(){var r=document.documentElement;var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+</body></html>
