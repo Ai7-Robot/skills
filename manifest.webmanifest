@@ -28,5 +28,7 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "/skills/",
+ "prefer_related_applications": false
 }

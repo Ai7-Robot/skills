@@ -1,5 +1,5 @@
 // Ai7 Skill service worker
-const CACHE = 'ai7-skill-v1';
+const CACHE = 'ai7-skill-v2';
 const SHELL = ['/skills/', '/skills/index.html', '/skills/assets/style.css?v=5', '/skills/assets/search.js', '/skills/manifest.webmanifest', '/skills/assets/icon-192.png', '/skills/assets/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL).catch(()=>{})).then(()=>self.skipWaiting()));
